@@ -24,7 +24,7 @@
 <meta property="og:image" content="https://stayeego.com/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="もみじの木と石の小道がある庭、その奥の白い家">
+<meta property="og:image:alt" content="サルスベリの木と石の小道がある庭、その奥の白い家">
 <meta property="og:url" content="https://stayeego.com/ja/story.html">
 <meta name="twitter:card" content="summary_large_image">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-72NQ8WRSH5"></script>
@@ -41,17 +41,17 @@ document.addEventListener('click', function (e) { var a = e.target.closest && e.
 </script>
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "752a172775df4c0fae4427a42d4a7b02"}'></script>
 <!-- seo:end -->
-<meta name="theme-color" content="#1F3A2B">
+<meta name="theme-color" content="#F6F4EF">
 <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../img/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
 <!-- fonts:start (written by scripts/stay_build_pages.py from stay/fonts; do not edit) -->
-<link rel="preload" as="font" type="font/woff2" href="../fonts/ja-shippori-600.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../fonts/ja-shippori-500.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="../fonts/ja-zenkaku-400.woff2" crossorigin>
 <style>
-@font-face { font-family: "Shippori Mincho"; font-weight: 600; font-display: swap; src: url(../fonts/ja-shippori-600.woff2) format("woff2"); }
-@font-face { font-family: "Zen Kaku Gothic New"; font-weight: 400; font-display: swap; src: url(../fonts/ja-zenkaku-400.woff2) format("woff2"); }
 @font-face { font-family: "Shippori Mincho"; font-weight: 500; font-display: swap; src: url(../fonts/ja-shippori-500.woff2) format("woff2"); }
+@font-face { font-family: "Zen Kaku Gothic New"; font-weight: 400; font-display: swap; src: url(../fonts/ja-zenkaku-400.woff2) format("woff2"); }
+@font-face { font-family: "Shippori Mincho"; font-weight: 600; font-display: swap; src: url(../fonts/ja-shippori-600.woff2) format("woff2"); }
 @font-face { font-family: "Zen Kaku Gothic New"; font-weight: 500; font-display: swap; src: url(../fonts/ja-zenkaku-500.woff2) format("woff2"); }
 @font-face { font-family: "Zen Kaku Gothic New"; font-weight: 700; font-display: swap; src: url(../fonts/ja-zenkaku-700.woff2) format("woff2"); }
 @font-face { font-family: "Fraunces"; font-weight: 400 600; font-display: swap; src: url(../fonts/fraunces.woff2) format("woff2"); }
@@ -60,340 +60,370 @@ document.addEventListener('click', function (e) { var a = e.target.closest && e.
 </style>
 <!-- fonts:end -->
 <style>
+/* Editorial layout (2026-11-28): paper ground, a framed photograph, small lowercase section labels, photo and text side by side.
+   Each language reads in its own serif; a sans face is kept for facts, numbers and small labels. */
 :root {
-  --green: #1F3A2B;       /* the wall colour of both rooms */
-  --green-deep: #172C20;
-  --bg: #F7F5F0;
-  --bg-alt: #EFEBE2;
-  --ink: #1B1D1A;
-  --muted: #5F645C;
-  --line: #DAD5C8;
-  --lamp: #E0812B;        /* the orange lamps */
-  --lamp-hover: #EE9440;
-  --wood: #8A4A2C;        /* the cherry bed frames */
+  --paper: #F6F4EF;
+  --paper-deep: #EFECE4;
+  --ink: #2B2A27;
+  --ink-soft: #5F5B53;
+  --ink-faint: #8E887E;
+  --green: #1F3A2B;        /* the wall colour of both rooms */
+  --green-deep: #15291E;
+  --lamp: #D47A2C;         /* the orange lamps */
+  --line: rgba(43, 42, 39, .14);
+  --line-strong: rgba(43, 42, 39, .28);
   --white: #FFFFFF;
 
-  /* Type: each language gets the faces and metrics its own typography expects */
-  --wordmark: "Fraunces", Georgia, serif;
-  --display: "Maru Buri", "Noto Serif KR", "Apple SD Gothic Neo", serif;
-  --text: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
-  --lh: 1.8;
-  --track: -0.003em;
-  --lh-display: 1.4;
-  --track-display: -0.018em;
-  --display-weight: 600;
-  --measure: 31em;        /* comfortable line length for body copy */
+  --latin: "Fraunces", Georgia, serif;          /* wordmark and section labels in every language */
+  --serif: "Maru Buri", "Noto Serif KR", "AppleMyungjo", serif;
+  --sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+  --fs: 15px;
+  --lh: 2.05;
+  --track: .03em;
+  --lh-head: 1.65;
+  --track-head: .05em;
+  --measure: 34em;
 }
 :root:lang(ja) {
-  --display: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
-  --text: "Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic", sans-serif;
-  --lh: 2;
-  --track: 0.04em;
-  --lh-display: 1.62;
-  --track-display: 0.07em;
-  --measure: 29em;
+  --serif: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --sans: "Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic", sans-serif;
+  --fs: 15px; --lh: 2.1; --track: .06em; --lh-head: 1.75; --track-head: .08em; --measure: 30em;
 }
-:root:lang(en) {
-  --display: "Fraunces", Georgia, serif;
-  --text: "Inter", "Helvetica Neue", Arial, sans-serif;
-  --lh: 1.65;
-  --track: 0;
-  --lh-display: 1.14;
-  --track-display: -0.02em;
-  --display-weight: 500;
-  --measure: 36em;
-}
-
 :root:lang(zh) {
-  --display: "Noto Serif SC", "Songti SC", "SimSun", serif;
-  --text: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
-  --lh: 1.9;
-  --track: 0.02em;
-  --lh-display: 1.5;
-  --track-display: 0.04em;
-  --display-weight: 600;
-  --measure: 27em;
+  --serif: "Noto Serif SC", "Songti SC", "SimSun", serif;
+  --sans: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --fs: 15px; --lh: 2; --track: .04em; --lh-head: 1.7; --track-head: .06em; --measure: 30em;
 }
-
-/* Traditional Chinese (zh-Hant): the :lang(zh) rules above apply too; only the faces differ */
 :root:lang(zh-Hant) {
-  --display: "Noto Serif TC", "Songti TC", "PMingLiU", serif;
-  --text: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --serif: "Noto Serif TC", "Songti TC", "PMingLiU", serif;
+  --sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
 }
-:root:lang(fr) {
-  --display: "Fraunces", Georgia, serif;
-  --text: "Inter", "Helvetica Neue", Arial, sans-serif;
-  --lh: 1.62;
-  --track: 0;
-  --lh-display: 1.16;
-  --track-display: -0.015em;
-  --display-weight: 500;
-  --measure: 36em;
+:root:lang(en), :root:lang(fr) {
+  --serif: "Fraunces", Georgia, serif;
+  --sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --fs: 16.5px; --lh: 1.75; --track: 0; --lh-head: 1.35; --track-head: 0; --measure: 36em;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 72px; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 84px; }
 body {
   margin: 0;
-  background: var(--bg);
+  background-color: var(--paper);
+  /* a faint paper grain */
+  background-image:
+    radial-gradient(rgba(43, 42, 39, .028) 1px, transparent 0),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240' viewBox='0 0 240 240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)' opacity='0.042'/%3E%3C/svg%3E");
+  background-size: 28px 28px, 240px 240px;
   color: var(--ink);
-  font-family: var(--text);
-  font-size: 16.5px;
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: var(--fs);
   line-height: var(--lh);
   letter-spacing: var(--track);
   word-break: keep-all;
   overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
 }
-:lang(ja) body { word-break: normal; line-break: strict; }
-:lang(ja) :is(h1, h2, h3) { word-break: auto-phrase; }   /* break Japanese headings between phrases where the browser can */
+:lang(ja) body, :lang(zh) body { word-break: normal; line-break: strict; }
+:lang(ja) :is(h1, h2, h3) { word-break: auto-phrase; }
 :lang(en) body, :lang(fr) body { word-break: normal; }
-:lang(zh) body { word-break: normal; line-break: strict; }
 img { display: block; max-width: 100%; height: auto; }
-a { color: inherit; text-underline-offset: 3px; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
 p, h1, h2, h3, figure, blockquote, dl, dd, ul { margin: 0; padding: 0; }
 ul { list-style: none; }
-button { font: inherit; color: inherit; }
-h1, h2, h3 {
-  font-family: var(--display);
-  font-weight: var(--display-weight);
-  line-height: var(--lh-display);
-  letter-spacing: var(--track-display);
-  text-wrap: balance;
-}
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: var(--lh-head); letter-spacing: var(--track-head); text-wrap: balance; }
 p { text-wrap: pretty; }
-.ln { display: block; }                 /* a sentence that should sit on its own line */
-:focus-visible { outline: 3px solid var(--lamp); outline-offset: 3px; border-radius: 2px; }
-.wrap { width: min(100% - 44px, 1120px); margin-inline: auto; }
-.copy { max-width: var(--measure); }
-.copy > p + p { margin-top: 14px; }
+:focus-visible { outline: 2px solid var(--lamp); outline-offset: 3px; }
+.vh { position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.wrap { width: 100%; max-width: calc(1080px + var(--gutter) * 2); margin: 0 auto; padding-inline: var(--gutter); }
+:root { --gutter: clamp(20px, 5vw, 56px); }
 
-.btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 52px;
-  padding: 0 28px;
-  border: 0;
-  border-radius: 999px;
-  background: var(--lamp);
-  color: var(--ink);
-  font-weight: 650;
-  font-size: 16px;
-  letter-spacing: 0;
-  text-decoration: none;
-  cursor: pointer;
-  transition: background-color .15s ease;
+/* links with an arrow, and the one filled button */
+.ed-link, .text-link {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-size: 13px; letter-spacing: .1em; color: var(--green);
+  padding-bottom: 4px; border-bottom: 1px solid rgba(31, 58, 43, .35);
+  transition: gap .25s ease, border-color .25s ease;
 }
-.btn:hover { background: var(--lamp-hover); }
-.btn.line { background: transparent; color: inherit; box-shadow: inset 0 0 0 1.5px currentColor; }
-.btn.line:hover { background: rgba(127, 127, 127, .12); }
-.btn.small { min-height: 42px; padding: 0 20px; font-size: 15px; }
-.text-link { font-weight: 600; color: var(--wood); }
+:lang(en) .ed-link, :lang(fr) .ed-link, :lang(en) .text-link, :lang(fr) .text-link { letter-spacing: .02em; font-size: 14.5px; }
+.ed-link::after, .text-link::after { content: "→"; font-family: var(--sans); }
+.ed-link:hover, .text-link:hover { gap: 16px; border-bottom-color: var(--green); }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  min-height: 50px; padding: 0 26px;
+  background: var(--green); color: var(--paper);
+  font-size: 13.5px; letter-spacing: .14em; transition: background .25s ease;
+}
+:lang(en) .btn, :lang(fr) .btn { letter-spacing: .04em; font-size: 15px; }
+.btn:hover { background: var(--green-deep); }
+.btn.line { background: transparent; color: var(--green); box-shadow: inset 0 0 0 1px rgba(31, 58, 43, .4); }
+.btn.line:hover { background: var(--green); color: var(--paper); }
 
 /* ---------- header ---------- */
 .site-head {
-  position: fixed;
-  inset: 0 0 auto 0;
-  z-index: 20;
-  color: var(--white);
-  transition: background-color .25s ease, color .25s ease, box-shadow .25s ease;
+  position: sticky; top: 0; z-index: 40;
+  background: rgba(246, 244, 239, .92);
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+  border-bottom: 1px solid transparent; transition: border-color .3s ease;
 }
-.site-head.solid { background: rgba(247, 245, 240, .96); color: var(--ink); box-shadow: 0 1px 0 var(--line); }
-.head-in { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 64px; }
-.wordmark { font-family: var(--wordmark); font-weight: 500; font-size: 22px; letter-spacing: 0.01em; text-decoration: none; white-space: nowrap; }
-/* phones: the menu opens as a sheet under the bar */
-.nav { display: none; }
-.site-head.open { background: var(--bg); color: var(--ink); box-shadow: 0 1px 0 var(--line); }
-.site-head.open .nav { position: fixed; inset: 64px 0 auto 0; display: flex; flex-direction: column; padding: 6px 22px 22px; background: var(--bg); box-shadow: 0 14px 24px rgba(27, 29, 26, .12); max-height: calc(100dvh - 64px); overflow-y: auto; }
-.site-head.open .nav a { padding: 15px 2px; border-bottom: 1px solid var(--line); font-family: var(--display); font-weight: var(--display-weight); font-size: 20px; text-decoration: none; }
-.site-head.open .nav a.nav-insta { border-bottom: 0; font-family: var(--text); font-weight: 500; font-size: 15px; color: var(--muted); }
-.nav a[aria-current="page"] { color: var(--wood); }
-.menu-btn { display: grid; place-items: center; width: 44px; height: 44px; margin-right: -8px; padding: 0; border: 0; border-radius: 50%; background: transparent; cursor: pointer; }
-.menu-btn svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; }
+.site-head.scrolled, .site-head.open { border-bottom-color: var(--line); }
+.head-in { max-width: 1280px; margin: 0 auto; padding: 14px var(--gutter); display: flex; align-items: center; justify-content: space-between; gap: 18px; min-height: 64px; }
+.brand { display: flex; align-items: center; gap: 12px; white-space: nowrap; min-width: 0; }
+.brand-mark { width: 28px; height: 28px; flex: none; color: var(--ink); }
+.brand-name { font-family: var(--latin); font-size: 16px; letter-spacing: .26em; text-transform: lowercase; }
+@media (max-width: 359px) { .brand-name { display: none; } }
+.brand-tag { display: none; font-size: 11.5px; color: var(--ink-soft); letter-spacing: .08em; padding-left: 14px; border-left: 1px solid var(--line); }
+.head-right { display: flex; align-items: center; gap: 8px; }
+.nav-book { font-size: 12.5px; letter-spacing: .08em; color: var(--green); border: 1px solid rgba(31, 58, 43, .35); padding: 6px 13px; white-space: nowrap; transition: background .25s ease, color .25s ease; }
+:lang(en) .nav-book, :lang(fr) .nav-book { letter-spacing: .02em; font-size: 13.5px; }
+.nav-book:hover { background: var(--green); color: var(--paper); border-color: var(--green); }
+.insta, .lang { display: none; }
+.insta { place-items: center; width: 38px; height: 38px; color: var(--ink-soft); transition: color .2s ease; }
+.insta:hover { color: var(--ink); }
+.insta svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.4; }
+.lang { position: relative; align-items: center; }
+.lang select { appearance: none; -webkit-appearance: none; background: transparent; color: var(--ink-soft); font-family: var(--sans); font-size: 12.5px; letter-spacing: .02em; padding: 6px 24px 6px 10px; border: 1px solid var(--line); border-radius: 0; cursor: pointer; }
+.lang select:hover { border-color: var(--line-strong); color: var(--ink); }
+.lang option { color: #2B2A27; background: #FFFFFF; }
+.lang svg { position: absolute; right: 7px; width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 1.6; pointer-events: none; color: var(--ink-faint); }
+.menu-btn { display: grid; place-items: center; width: 40px; height: 40px; margin-right: -8px; }
+.menu-btn svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.3; stroke-linecap: round; }
 .menu-btn path { transition: transform .2s ease, opacity .2s ease; transform-origin: 12px 12px; }
 .site-head.open .m1 { transform: translateY(5px) rotate(45deg); }
 .site-head.open .m2 { opacity: 0; }
 .site-head.open .m3 { transform: translateY(-5px) rotate(-45deg); }
-.head-right { display: flex; align-items: center; gap: 10px; }
-.head-right .btn { display: none; }
-.head-right .insta { display: none; }
-.insta { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; transition: background-color .15s ease; }
-.insta:hover { background: rgba(127, 127, 127, .18); }
-.insta svg { width: 30px; height: 30px; fill: none; stroke: currentColor; stroke-width: 1.6; }
-.lang { position: relative; display: inline-flex; align-items: center; }
-.lang select { appearance: none; -webkit-appearance: none; background: transparent; color: inherit; font: inherit; font-size: 14px; font-weight: 600; letter-spacing: 0; padding: 8px 30px 8px 14px; border: 1px solid; border-color: color-mix(in srgb, currentColor 38%, transparent); border-radius: 999px; cursor: pointer; }
-.lang select:hover { border-color: currentColor; }
-.lang option { color: #1B1D1A; background: #FFFFFF; }
-.lang svg { position: absolute; right: 11px; width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+/* phones and tablets: the menu opens as a sheet under the bar */
+.nav { display: none; }
+.site-head.open .nav {
+  position: fixed; inset: 64px 0 auto 0; display: flex; flex-direction: column;
+  padding: 8px var(--gutter) 26px; background: var(--paper);
+  box-shadow: 0 18px 28px rgba(43, 42, 39, .08); max-height: calc(100dvh - 64px); overflow-y: auto;
+}
+.site-head.open .nav > a { padding: 16px 2px; border-bottom: 1px solid var(--line); font-size: 17px; letter-spacing: .06em; }
+.site-head.open .nav > a.nav-insta { border-bottom: 0; font-family: var(--sans); font-size: 13.5px; color: var(--ink-soft); letter-spacing: .02em; }
+.nav a[aria-current="page"] { color: var(--green); }
+.nav-langs { display: flex; flex-wrap: wrap; gap: 8px 18px; padding: 6px 2px 0; font-family: var(--sans); font-size: 13.5px; color: var(--ink-soft); }
+.nav-langs a[aria-current] { color: var(--ink); border-bottom: 1px solid var(--ink); }
 
-/* ---------- hero slideshow ---------- */
-.hero { position: relative; min-height: min(92svh, 820px); display: flex; align-items: flex-end; color: var(--white); background: var(--green-deep); overflow: hidden; }
-.lang-hint { position: absolute; z-index: 3; top: 78px; right: 22px; padding: 9px 16px; border-radius: 999px; background: rgba(247, 245, 240, .94); color: var(--ink); font-size: 14px; font-weight: 600; letter-spacing: 0; text-decoration: none; }
-.lang-hint[hidden] { display: none; }
-.lang-hint:hover { background: var(--white); }
+/* ---------- framed hero ---------- */
+.hero { padding: 6px var(--gutter) 0; position: relative; }
+.hero-frame { position: relative; width: 100%; max-width: 1200px; margin: 0 auto; aspect-ratio: 4 / 5; max-height: 74svh; min-height: 360px; overflow: hidden; background: #1C1D1B; }
 .slide { position: absolute; inset: 0; opacity: 0; transition: opacity 1.4s ease; }
 .slide.on { opacity: 1; }
-.slide img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
-.hero::after {
-  content: "";
-  position: absolute; inset: 0;
-  background: linear-gradient(180deg, rgba(14, 24, 18, .45) 0%, rgba(14, 24, 18, 0) 22%, rgba(14, 24, 18, 0) 36%, rgba(14, 24, 18, .8) 100%);
-  pointer-events: none;
-}
-.hero-copy { position: relative; z-index: 1; padding: 0 0 54px; }
-.hero-lines { display: grid; }
-.hero-line { grid-area: 1 / 1; align-self: end; opacity: 0; visibility: hidden; transition: opacity .8s ease, visibility 0s linear .8s; }
-.hero-line.on { opacity: 1; visibility: visible; transition: opacity .9s ease .3s, visibility 0s; }
-.hero h1, .hero-h { text-wrap: balance; }
-.hero h1, .hero-h {
-  margin: 0;
-  font-family: var(--display);
-  font-weight: var(--display-weight);
-  line-height: var(--lh-display);
-  letter-spacing: var(--track-display);
-  text-wrap: balance;
-  font-size: clamp(31px, 8.6vw, 60px);
-}
-.hero-sub { margin-top: 16px; font-size: 17px; color: rgba(255, 255, 255, .92); }
-.hero-actions { margin-top: 26px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; }
-.hero-proof { font-size: 14.5px; color: rgba(255, 255, 255, .88); }
-.dots { position: absolute; z-index: 2; left: 0; right: 0; bottom: 18px; display: flex; justify-content: center; gap: 4px; }
-.dots button { width: 28px; height: 24px; padding: 0; border: 0; background: none; cursor: pointer; position: relative; }
-.dots button::after { content: ""; position: absolute; left: 4px; right: 4px; top: 11px; height: 2px; border-radius: 2px; background: rgba(255, 255, 255, .45); transition: background-color .3s ease; }
-.dots button[aria-current="true"]::after { background: var(--white); }
+.slide img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.92) contrast(.98); transform: scale(1.03); transition: transform 8s ease-out; }
+.slide.on img { transform: none; }
+.hero-frame::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(circle at center, rgba(18, 18, 16, .34) 0%, rgba(18, 18, 16, .08) 48%, rgba(18, 18, 16, .28) 100%); }
+.hero-emblem { position: absolute; inset: 0; z-index: 2; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; color: rgba(255, 255, 255, .94); pointer-events: none; text-shadow: 0 2px 18px rgba(0, 0, 0, .35); }
+.hero-emblem svg { width: clamp(52px, 6vw, 70px); height: auto; opacity: .92; filter: drop-shadow(0 2px 10px rgba(0, 0, 0, .3)); }
+.hero-emblem span { font-family: var(--latin); font-size: clamp(13px, 1.4vw, 15px); letter-spacing: .42em; padding-left: .42em; }
+.hero-arrow { position: absolute; top: 50%; z-index: 3; transform: translateY(-50%); width: 46px; height: 46px; display: grid; place-items: center; color: rgba(255, 255, 255, .78); transition: color .25s ease; }
+.hero-arrow:hover { color: #fff; }
+.hero-arrow.prev { left: 6px; }
+.hero-arrow.next { right: 6px; }
+.hero-arrow svg { width: 22px; height: 22px; stroke: currentColor; fill: none; stroke-width: 1.1; }
+.dots { position: absolute; z-index: 3; left: 50%; bottom: 14px; transform: translateX(-50%); display: flex; gap: 2px; }
+.dots button { width: 20px; height: 20px; display: grid; place-items: center; }
+.dots button::after { content: ""; width: 6px; height: 6px; border-radius: 50%; background: rgba(255, 255, 255, .42); transition: background .3s ease, transform .3s ease; }
+.dots button[aria-current="true"]::after { background: rgba(255, 255, 255, .95); transform: scale(1.25); }
+.hero-cap { max-width: 1200px; margin: 12px auto 0; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 16px; font-size: 12px; color: var(--ink-faint); letter-spacing: .05em; }
+.hero-caps { display: grid; flex: 1 1 18em; }
+.cap { grid-area: 1 / 1; opacity: 0; transition: opacity .8s ease; }
+.cap.on { opacity: 1; }
+.hero-place { font-family: var(--latin); letter-spacing: .12em; }
+.lang-hint { position: absolute; z-index: 4; top: 18px; right: calc(var(--gutter) + 14px); padding: 8px 14px; background: rgba(246, 244, 239, .95); color: var(--ink); font-family: var(--sans); font-size: 13px; }
+.lang-hint[hidden] { display: none; }
 
-/* ---------- at a glance ---------- */
-.glance { border-bottom: 1px solid var(--line); }
-.glance dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.glance div { padding: 20px 0; }
-@media (max-width: 859px) { .glance dl > div:nth-child(odd) { padding-right: 14px; } }
-.glance div:nth-child(even) { padding-left: 18px; border-left: 1px solid var(--line); }
-.glance div:nth-child(n+3) { border-top: 1px solid var(--line); }
-.glance dt { font-size: 13.5px; color: var(--muted); }
-.glance dd { font-family: var(--display); font-weight: var(--display-weight); font-size: 18px; line-height: 1.45; margin-top: 2px; overflow-wrap: anywhere; text-wrap: balance; }
-:root:lang(ko) .glance dd { white-space: nowrap; }
+/* ---------- prologue ---------- */
+.prologue { padding: clamp(88px, 14vw, 170px) var(--gutter) clamp(72px, 11vw, 140px); text-align: center; }
+.pro-in { max-width: 560px; margin: 0 auto; }
+.pro-in p { font-size: clamp(15px, 1.5vw, 16.5px); line-height: 2.35; letter-spacing: .07em; }
+:lang(en) .pro-in p, :lang(fr) .pro-in p { line-height: 1.95; letter-spacing: .01em; font-size: clamp(16.5px, 1.6vw, 18px); }
+.pro-in p + p { margin-top: 34px; }
+.pro-in .pro-sign { margin-top: 48px; font-family: var(--latin); font-size: 12px; letter-spacing: .28em; color: var(--ink-faint); }
 
 /* ---------- sections ---------- */
-.band { padding: 76px 0; }
-.band.alt { background: var(--bg-alt); }
-.band h2 { font-size: clamp(27px, 6.6vw, 40px); }
-.band h2 + .copy, .band h2 + p { margin-top: 18px; }
-.note { margin-top: 14px; font-size: 15px; color: var(--muted); }
-.duo { display: grid; gap: 34px; }
-.duo .media img { width: 100%; border-radius: 3px; }
-.sign { margin-top: 22px; font-family: var(--display); font-weight: var(--display-weight); color: var(--wood); }
-.featured { margin-top: 30px; padding: 22px 24px; background: var(--bg-alt); border-radius: 3px; max-width: var(--measure); }
-.featured-quote { font-family: var(--display); font-size: 18px; line-height: 1.7; }
-.featured-by { margin-top: 10px; font-size: 14.5px; color: var(--muted); }
-.featured p + p { margin-top: 10px; }
-.more { margin-top: 30px; }
-.rv-links { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; }
-.sub-head { margin-top: 44px; font-size: 20px; }
-.sub-head + p { margin-top: 6px; color: var(--muted); font-size: 15.5px; }
+.sec { padding: clamp(60px, 9vw, 116px) 0; }
+.sec-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin-bottom: clamp(28px, 4vw, 46px); }
+.sec-en { font-family: var(--latin); font-size: clamp(21px, 2.3vw, 25px); letter-spacing: .14em; text-transform: lowercase; color: var(--ink); line-height: 1.2; }
+.sec-rule { display: inline-block; width: 48px; height: 1px; background: var(--line-strong); transform: translateY(-5px); }
+.sec-ko { font-size: 12.5px; letter-spacing: .14em; color: var(--ink-soft); line-height: 1.5; }
+:lang(en) .sec-ko, :lang(fr) .sec-ko { letter-spacing: .04em; font-size: 14px; font-style: italic; }
 
-/* ---------- photo grids (open the viewer) ---------- */
-.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 22px; }
-.grid button { position: relative; padding: 0; border: 0; background: var(--line); cursor: zoom-in; border-radius: 3px; overflow: hidden; aspect-ratio: 1; }
-.grid img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
-.grid button:hover img { transform: scale(1.04); }
-.grid .rest { position: absolute; inset: 0; display: grid; place-items: center; background: rgba(23, 44, 32, .66); color: var(--white); font-weight: 650; font-size: 17px; }
-.grid.feature { grid-template-columns: repeat(2, 1fr); }
-.grid.feature button { aspect-ratio: 4 / 3; }
+/* photo on one side, words on the other */
+.ed-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(26px, 4.5vw, 64px); align-items: start; }
+.ed-grid > * { min-width: 0; }
+.ed-stage { position: relative; display: block; width: 100%; aspect-ratio: 4 / 3; overflow: hidden; background: var(--paper-deep); cursor: zoom-in; }
+.ed-stage img { width: 100%; height: 100%; object-fit: cover; transition: opacity .4s ease, transform .8s ease; }
+.ed-stage:hover img { transform: scale(1.015); }
+.ed-thumbs { display: grid; grid-template-columns: repeat(var(--n, 5), 1fr); gap: 8px; margin-top: 10px; }
+.ed-thumb { position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: var(--paper-deep); opacity: .55; transition: opacity .25s ease; }
+.ed-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.ed-thumb:hover, .ed-thumb[aria-pressed="true"] { opacity: 1; }
+.ed-thumb[aria-pressed="true"]::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--lamp); }
+.ed-body { padding-top: 2px; }
+.ed-sub { font-size: 17px; letter-spacing: .06em; margin-bottom: 20px; }
+:lang(en) .ed-sub, :lang(fr) .ed-sub { font-size: 21px; letter-spacing: 0; }
+.ed-no { font-family: var(--latin); color: var(--ink-faint); margin-right: 4px; }
+.ed-en { font-family: var(--latin); color: var(--ink-soft); font-size: .86em; letter-spacing: .02em; }
+:lang(en) .ed-en, :lang(fr) .ed-en { display: none; }
+.ed-copy { max-width: var(--measure); }
+.ed-copy p { color: var(--ink-soft); font-size: .95em; line-height: calc(var(--lh) + .05); }
+.ed-copy p + p { margin-top: 16px; }
+.ed-meta { margin-top: 26px; padding-top: 16px; border-top: 1px solid var(--line); font-family: var(--sans); font-size: 12.5px; color: var(--ink-faint); line-height: 1.95; letter-spacing: .02em; }
+ul.ed-meta li { display: inline; }
+ul.ed-meta li + li::before { content: " · "; }
+.ed-body .ed-link { margin-top: 24px; }
+.room-gap { height: clamp(64px, 9vw, 110px); }
 
-/* guest words set in the language they were written in */
-.said { margin-top: 34px; padding-left: 20px; border-left: 2px solid var(--lamp); max-width: 33em; }
-.orig { font-size: 18px; line-height: 1.75; }
-.orig:lang(ja) { font-family: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif; font-weight: 500; letter-spacing: 0.04em; line-height: 1.9; word-break: normal; line-break: strict; }
-.orig:lang(zh-Hant) { font-family: "Noto Serif TC", "Songti TC", serif; font-weight: 500; letter-spacing: 0.03em; line-height: 1.85; word-break: normal; }
-.orig:lang(en), .orig:lang(fr) { font-family: "Fraunces", Georgia, serif; font-size: 19px; line-height: 1.5; letter-spacing: -0.005em; word-break: normal; }
-.tr { margin-top: 10px; font-size: 15.5px; color: var(--muted); }
-.by { margin-top: 12px; font-size: 14px; color: var(--muted); }
-/* a translation is not shown when the page is already in the guest's language */
+/* a quiet note in a light box */
+.quiet-note { margin-top: clamp(48px, 6vw, 76px); padding: clamp(22px, 3.5vw, 36px) clamp(22px, 4vw, 42px); background: rgba(255, 255, 255, .5); border: 1px solid var(--line); display: grid; gap: 22px; align-items: center; }
+.quiet-note h3 { font-size: 15px; letter-spacing: .06em; margin-bottom: 10px; }
+:lang(en) .quiet-note h3, :lang(fr) .quiet-note h3 { font-size: 18px; letter-spacing: 0; }
+.quiet-note p { font-size: .92em; color: var(--ink-soft); }
+.quiet-note .ed-stage { aspect-ratio: 4 / 3; }
+
+/* three pictures of different sizes */
+.mosaic { display: grid; gap: 26px; align-items: end; }
+.mosaic figure { display: flex; flex-direction: column; gap: 12px; }
+.mosaic .ed-stage { aspect-ratio: auto; }
+.mosaic .tall .ed-stage { aspect-ratio: 3 / 4; }
+.mosaic .mid .ed-stage { aspect-ratio: 4 / 3; }
+.mosaic .sq .ed-stage { aspect-ratio: 1; }
+.mosaic figcaption { font-size: 12.5px; color: var(--ink-faint); line-height: 1.85; letter-spacing: .03em; }
+:lang(en) .mosaic figcaption, :lang(fr) .mosaic figcaption { font-size: 14px; letter-spacing: 0; line-height: 1.6; }
+
+/* hosts */
+.host-grid { display: grid; gap: clamp(30px, 5vw, 72px); align-items: center; }
+.host-photo { aspect-ratio: 4 / 4.2; overflow: hidden; background: var(--paper-deep); }
+.host-photo img { width: 100%; height: 100%; object-fit: cover; }
+.host-quote { margin-top: 28px; padding-left: 18px; border-left: 1.5px solid var(--green); font-size: .95em; line-height: 2; }
+:lang(en) .host-quote, :lang(fr) .host-quote { line-height: 1.6; font-style: italic; }
+.host-quote small { display: block; margin-top: 8px; font-family: var(--sans); font-size: 12px; font-style: normal; color: var(--ink-faint); line-height: 1.6; }
+.host-quote small a { border-bottom: 1px solid var(--line-strong); }
+.host-grid .ed-link { margin-top: 26px; }
+
+/* guest words: the original as written, the translation in the page language under it */
+.voices { display: grid; gap: 34px; }
+.voice { padding-top: 22px; border-top: 1px solid var(--line); display: flex; flex-direction: column; justify-content: space-between; gap: 18px; }
+.voice .orig { font-size: 12.5px; color: var(--ink-faint); line-height: 1.9; }
+.voice .tr { margin-top: 10px; font-size: .95em; line-height: 2.05; }
+:lang(en) .voice .tr, :lang(fr) .voice .tr { line-height: 1.6; }
+.by { font-family: var(--sans); font-size: 12px; color: var(--ink-faint); letter-spacing: .04em; }
+.voices-foot { margin-top: 38px; display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 16px; font-size: 13.5px; color: var(--ink-soft); }
+/* the translation is left out when the page is in the guest's own language; then the original is the one to read */
 :root:lang(ja) [data-orig="ja"] .tr, :root:lang(en) [data-orig="en"] .tr,
-:root:lang(zh) [data-orig="zh"] .tr, :root:lang(fr) [data-orig="fr"] .tr { display: none; }
-/* Korean guest words keep a Korean face whatever the page language */
-.orig:lang(ko) { font-family: "Pretendard Variable", Pretendard, -apple-system, "Apple SD Gothic Neo", sans-serif; letter-spacing: -0.003em; word-break: keep-all; }
+:root:lang(zh) [data-orig="zh"] .tr, :root:lang(fr) [data-orig="fr"] .tr, .tr:empty { display: none; }
+:root:lang(ja) .voice[data-orig="ja"] .orig, :root:lang(en) .voice[data-orig="en"] .orig,
+:root:lang(zh) .voice[data-orig="zh"] .orig, :root:lang(fr) .voice[data-orig="fr"] .orig, :root:lang(ko) .voice[data-orig="ko"] .orig { font-size: .95em; color: var(--ink); }
+/* guest words keep a face for the script they were written in */
+.orig:lang(ko) { font-family: "Maru Buri", "AppleMyungjo", serif; word-break: keep-all; }
+.orig:lang(ja) { font-family: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif; font-weight: 500; letter-spacing: .04em; word-break: normal; line-break: strict; }
+.orig:lang(zh-Hans) { font-family: "Noto Serif SC", "Songti SC", serif; font-weight: 500; letter-spacing: .03em; word-break: normal; }
+.orig:lang(zh-Hant) { font-family: "Noto Serif TC", "Songti TC", serif; font-weight: 500; letter-spacing: .03em; word-break: normal; }
+.orig:lang(en), .orig:lang(fr) { font-family: "Fraunces", Georgia, serif; font-style: italic; letter-spacing: 0; word-break: normal; }
 
-/* ---------- rooms ---------- */
-.rooms { display: grid; gap: 64px; margin-top: 40px; }
-.room { display: flex; flex-direction: column; }
-.room .main { position: relative; display: block; width: 100%; padding: 0; border: 0; background: var(--line); border-radius: 3px; overflow: hidden; cursor: zoom-in; }
-.room .main img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
-.room .count { position: absolute; right: 12px; bottom: 12px; padding: 7px 14px; border-radius: 999px; background: rgba(27, 29, 26, .78); color: var(--white); font-size: 14px; font-weight: 600; }
-.room .grid { grid-template-columns: repeat(4, 1fr); margin-top: 6px; }
-.room h3 { font-size: 27px; margin-top: 24px; }
-.room .copy { margin-top: 10px; }
-.specs { margin-top: 18px; border-top: 1px solid var(--line); }
-.specs li { padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 15.5px; }
-.room .btn { margin-top: 26px; align-self: flex-start; }
-.lobby { margin-top: 72px; padding-top: 56px; border-top: 1px solid var(--line); display: grid; gap: 28px; }
-.lobby h3 { font-size: 24px; }
-.lobby .copy { margin-top: 12px; }
+/* information and booking */
+.info-grid { display: grid; gap: 40px; border-top: 1px solid var(--line); padding-top: 38px; }
+.info-dl { display: grid; grid-template-columns: 96px 1fr; row-gap: 14px; column-gap: 18px; font-family: var(--sans); font-size: 13.5px; line-height: 1.8; }
+.info-dl dt { color: var(--ink-faint); letter-spacing: .03em; }
+.info-dl dd { color: var(--ink-soft); }
+.book-box { padding: 34px 30px; border: 1px solid var(--line-strong); background: rgba(255, 255, 255, .48); display: flex; flex-direction: column; justify-content: space-between; gap: 24px; }
+.book-box h3 { font-size: 17px; letter-spacing: .05em; margin-bottom: 10px; }
+:lang(en) .book-box h3, :lang(fr) .book-box h3 { font-size: 21px; letter-spacing: 0; }
+.book-box p { font-size: .92em; color: var(--ink-soft); }
+.book-box .btn::after { content: "→"; font-family: var(--sans); }
 
-/* ---------- photo reels: a guest's photo with what that guest wrote ---------- */
-.reel-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-top: 44px; }
-.reel-head .sub-head { margin-top: 0; }
-.reel-head.solo { margin-top: 28px; justify-content: flex-end; }
-.reel-nav { display: none; gap: 8px; flex: none; }
-.reel-nav button { width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--line); background: transparent; cursor: pointer; display: grid; place-items: center; }
-.reel-nav button:hover { border-color: var(--ink); }
-.reel-nav svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-.reel {
-  display: flex;
-  gap: 12px;
-  margin: 20px -22px 0;
-  padding: 0 22px 14px;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  scroll-padding-inline: 22px;
-  -webkit-overflow-scrolling: touch;
-  scrollbar-width: thin;
+/* ---------- footer ---------- */
+.site-foot { margin-top: clamp(40px, 7vw, 90px); padding: 56px 0 72px; border-top: 1px solid var(--line); text-align: center; }
+.foot-mark { width: 32px; height: 32px; margin: 0 auto 14px; color: var(--ink-soft); }
+.foot-name { font-family: var(--latin); font-size: 15px; letter-spacing: .36em; padding-left: .36em; }
+.foot-addr, .foot-legal { margin-top: 8px; font-family: var(--sans); font-size: 12px; color: var(--ink-faint); letter-spacing: .04em; line-height: 1.7; }
+.foot-legal { margin-top: 2px; }
+.foot-links, .foot-langs { margin-top: 22px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 22px; font-size: 12.5px; color: var(--ink-soft); letter-spacing: .06em; }
+:lang(en) .foot-links, :lang(fr) .foot-links { letter-spacing: 0; font-size: 14px; }
+.foot-langs { margin-top: 14px; font-family: var(--sans); font-size: 12px; color: var(--ink-faint); letter-spacing: 0; }
+.foot-links a:hover, .foot-langs a:hover { color: var(--ink); }
+.foot-langs a[aria-current] { color: var(--ink); }
+
+/* ---------- photo viewer ---------- */
+.viewer { width: 100vw; max-width: 100vw; height: 100dvh; max-height: 100dvh; margin: 0; padding: 0; border: 0; background: rgba(24, 24, 22, .95); color: var(--white); }
+.viewer::backdrop { background: rgba(24, 24, 22, .95); }
+.viewer-in { height: 100%; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
+.viewer-bar { display: flex; align-items: center; justify-content: space-between; padding: 14px 18px; font-family: var(--sans); font-size: 13px; color: rgba(255, 255, 255, .78); letter-spacing: .04em; }
+.viewer-stage { min-height: 0; display: grid; place-items: center; padding: 0 12px; }
+.viewer-stage img { max-width: 100%; max-height: calc(100dvh - 176px); width: auto; height: auto; object-fit: contain; }
+.viewer-nav { display: flex; justify-content: center; gap: 12px; padding: 16px 18px calc(18px + env(safe-area-inset-bottom)); }
+.icon-btn { width: 46px; height: 46px; border-radius: 50%; background: rgba(255, 255, 255, .1); display: grid; place-items: center; }
+.icon-btn:hover { background: rgba(255, 255, 255, .2); }
+.icon-btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---------- gentle reveal (only what starts below the fold) ---------- */
+.js-reveal .reveal:not(.in) { opacity: 0; transform: translateY(16px); }
+.reveal { transition: opacity .8s ease, transform .8s ease; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .js-reveal .reveal:not(.in) { opacity: 1; transform: none; }
+  *, .slide img { transition: none !important; transform: none !important; }
 }
-.card { flex: 0 0 74%; scroll-snap-align: start; }
-.shot { display: block; width: 100%; padding: 0; border: 0; border-radius: 3px; overflow: hidden; background: var(--line); cursor: zoom-in; aspect-ratio: 4 / 5; }
-.shot img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
-.shot:hover img { transform: scale(1.03); }
+
+/* ---------- other pages: story, the stay, reviews, getting here, local picks, privacy ---------- */
+.page-head { padding: clamp(56px, 9vw, 104px) 0 clamp(8px, 2vw, 16px); }
+.eyebrow { display: flex; align-items: center; gap: 12px; font-size: 12.5px; letter-spacing: .14em; color: var(--ink-soft); }
+.eyebrow::after { content: ""; width: 48px; height: 1px; background: var(--line-strong); }
+:lang(en) .eyebrow, :lang(fr) .eyebrow { font-family: var(--latin); text-transform: lowercase; letter-spacing: .12em; font-size: 15px; }
+.page-head h1 { margin-top: 16px; font-size: clamp(25px, 4.4vw, 38px); letter-spacing: .04em; line-height: 1.55; }
+:lang(en) .page-head h1, :lang(fr) .page-head h1 { letter-spacing: -.005em; line-height: 1.2; font-size: clamp(30px, 5vw, 46px); }
+.page-head .lead { margin-top: 18px; max-width: var(--measure); color: var(--ink-soft); }
+.page-head .sign, .sign { margin-top: 16px; font-size: 13px; letter-spacing: .14em; color: var(--ink-faint); }
+.page-head + .sec, .page-head + .pk-filter + .sec { padding-top: clamp(36px, 5vw, 60px); }
+h1.sec-head { margin-top: clamp(16px, 4vw, 40px); }
+.jump { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
+.jump a, .pk-chips button, .rv-sort button { display: inline-flex; align-items: center; gap: 6px; min-height: 38px; padding: 0 15px; border: 1px solid var(--line); font-family: var(--sans); font-size: 13px; letter-spacing: .02em; color: var(--ink-soft); transition: border-color .2s ease, color .2s ease; }
+.jump a:hover, .pk-chips button:hover, .rv-sort button:hover { border-color: var(--line-strong); color: var(--ink); }
+.pk-chips button[aria-pressed="true"], .rv-sort button[aria-pressed="true"] { background: var(--green); border-color: var(--green); color: var(--paper); }
+.pk-chips .num { opacity: .65; font-size: 12px; }
+.note { margin-top: 14px; font-size: .92em; color: var(--ink-soft); }
+.sec-title { font-size: 17px; letter-spacing: .06em; }
+:lang(en) .sec-title, :lang(fr) .sec-title { font-size: 22px; letter-spacing: 0; }
+.sec-title + p { margin-top: 8px; color: var(--ink-soft); font-size: .92em; max-width: var(--measure); }
+
+/* the stay: guest photos in a sideways reel */
+.reel-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; }
+.reel-nav { display: none; gap: 8px; flex: none; }
+.reel-nav button { width: 40px; height: 40px; border: 1px solid var(--line); display: grid; place-items: center; transition: border-color .2s ease; }
+.reel-nav button:hover { border-color: var(--ink); }
+.reel-nav svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+.reel { display: flex; gap: 12px; margin: 24px calc(var(--gutter) * -1) 0; padding: 0 var(--gutter) 14px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter); scrollbar-width: thin; }
+.card { flex: 0 0 72%; scroll-snap-align: start; }
+.shot { display: block; width: 100%; overflow: hidden; background: var(--paper-deep); cursor: zoom-in; aspect-ratio: 4 / 5; }
+.shot img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+.shot:hover img { transform: scale(1.02); }
 .card figcaption { padding-top: 12px; }
-.card .orig { font-size: 15.5px; line-height: 1.7; }
-.card .orig:lang(en), .card .orig:lang(fr) { font-size: 16.5px; }
-.card .orig:lang(zh-Hans), .rv .orig:lang(zh-Hans) { font-family: "Noto Serif SC", "Songti SC", "Noto Serif TC", serif; font-weight: 500; letter-spacing: 0.03em; word-break: normal; }
-.card .tr { font-size: 14.5px; margin-top: 8px; }
-.card .by { margin-top: 8px; font-size: 13.5px; }
-.tr:empty { display: none; }
+.card .orig { font-size: 13.5px; line-height: 1.9; }
+.card .tr { margin-top: 6px; font-size: 12.5px; color: var(--ink-faint); line-height: 1.85; }
+.card .by { margin-top: 8px; }
+.said { margin-top: 40px; padding-left: 18px; border-left: 1.5px solid var(--green); max-width: 34em; }
+.said .orig { font-size: .98em; line-height: 1.95; }
+.said .tr { margin-top: 8px; font-size: .9em; color: var(--ink-soft); }
+.said .by { margin-top: 10px; }
 
-/* ---------- reviews, laid out the way Airbnb shows them ---------- */
-.rv-top { display: grid; gap: 18px; padding-bottom: 30px; border-bottom: 1px solid var(--line); }
-.rv-score { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px; margin-top: 18px; }
-.rv-score b { font-family: var(--display); font-weight: var(--display-weight); font-size: clamp(46px, 13vw, 68px); line-height: 1; letter-spacing: -0.02em; }
-.rv-score span { font-size: 15px; color: var(--muted); max-width: 22em; }
-.rv { padding: 30px 0; border-bottom: 1px solid var(--line); }
-.rv-who { display: flex; align-items: center; gap: 13px; }
-.avatar { width: 46px; height: 46px; flex: none; border-radius: 50%; background: var(--ink); color: var(--white); display: grid; place-items: center; font-weight: 600; font-size: 17px; }
-.rv-who b { display: block; font-size: 16px; line-height: 1.35; }
-.rv-meta { display: block; font-size: 13.5px; color: var(--muted); line-height: 1.5; }
-.stars { color: var(--ink); font-size: 10.5px; letter-spacing: 1.5px; vertical-align: 1px; margin-right: 6px; }
-.rv .orig { margin-top: 16px; font-size: 16.5px; line-height: 1.75; }
-.rv .orig:lang(en), .rv .orig:lang(fr) { font-size: 18px; line-height: 1.55; }
-.rv .tr { margin-top: 10px; }
-
-/* ---------- access and questions ---------- */
-.rows { margin-top: 26px; border-top: 1px solid var(--line); }
-.rows li { padding: 18px 0; border-bottom: 1px solid var(--line); }
-.rows b { display: block; font-family: var(--display); font-weight: var(--display-weight); font-size: 17.5px; }
-.faq { margin-top: 26px; border-top: 1px solid var(--line); }
+/* questions */
+.faq { border-top: 1px solid var(--line); max-width: 46em; }
 .faq details { border-bottom: 1px solid var(--line); }
-.faq summary { cursor: pointer; padding: 18px 34px 18px 0; font-weight: 600; list-style: none; position: relative; }
+.faq summary { cursor: pointer; padding: 18px 34px 18px 0; list-style: none; position: relative; font-size: .98em; letter-spacing: .03em; }
 .faq summary::-webkit-details-marker { display: none; }
-.faq summary::after { content: ""; position: absolute; right: 6px; top: 27px; width: 9px; height: 9px; border-right: 1.5px solid var(--wood); border-bottom: 1.5px solid var(--wood); transform: translateY(-50%) rotate(45deg); transition: transform .2s ease; }
-.faq details[open] summary::after { transform: translateY(-20%) rotate(225deg); }
-.faq details p { padding: 0 0 20px; color: var(--muted); }
-.two-col { display: grid; gap: 64px; }
+.faq summary::after { content: ""; position: absolute; right: 6px; top: 50%; width: 8px; height: 8px; border-right: 1px solid var(--ink-soft); border-bottom: 1px solid var(--ink-soft); transform: translateY(-70%) rotate(45deg); transition: transform .2s ease; }
+.faq details[open] summary::after { transform: translateY(-30%) rotate(225deg); }
+.faq details p { padding: 0 0 20px; color: var(--ink-soft); font-size: .93em; }
 
-/* ---------- getting here: schematic map and the real one ---------- */
-.maps { display: grid; gap: 28px; margin-top: 30px; }
-.mapcard figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
-.map-credit { display: block; margin-top: 2px; font-size: 12px; }
+/* getting here */
+.maps { display: grid; gap: 28px; }
+.mapcard figcaption { margin-top: 10px; font-family: var(--sans); font-size: 12.5px; color: var(--ink-faint); line-height: 1.8; }
+.mapcard figcaption .text-link { margin-top: 6px; }
+.map-credit { display: block; margin-top: 2px; font-size: 11.5px; }
 /* waymap:start */
 .waymap { display: block; width: 100%; height: auto; background: #D2DFDA; border-radius: 4px; }
 .map-route { fill: none; stroke: var(--green); stroke-width: 1.8; stroke-linecap: round; }
@@ -409,220 +439,153 @@ p { text-wrap: pretty; }
 .waymap .map-water { font-size: 16px; fill: #7D978C; stroke: none; letter-spacing: 0.16em; }
 .waymap .map-km { font-size: 15px; font-weight: 500; fill: var(--wood); fill-opacity: .8; stroke-width: 5px; }
 /* waymap:end */
-.gmap { display: block; width: 100%; aspect-ratio: 32 / 25; border: 0; border-radius: 4px; background: var(--bg-alt); }
-.ways { margin-top: 36px; }
-#faq .faq { max-width: 44em; }
-
-/* ---------- closing ---------- */
-.closing { background: var(--green-deep); color: var(--white); padding: 84px 0 calc(112px + env(safe-area-inset-bottom)); }
-.closing h2 { font-size: clamp(29px, 7.2vw, 46px); }
-.closing h2 + p { margin-top: 16px; color: rgba(255, 255, 255, .86); max-width: var(--measure); }
-.choose { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
-.choose[hidden] { display: none; }
-
-.foot { margin-top: 72px; padding-top: 26px; border-top: 1px solid rgba(255, 255, 255, .18); display: grid; gap: 10px; font-size: 14px; color: rgba(255, 255, 255, .66); }
-.foot .wordmark { color: var(--white); font-size: 20px; }
-.foot-links { display: grid; gap: 8px; }
-.foot-links .foot-small { font-size: 13px; color: var(--muted); }
-.band.policy h2 { font-size: 21px; margin-top: 40px; }
-.band.policy h2:first-child { margin-top: 0; }
-.band.policy .copy > p + p { margin-top: 12px; }
-.policy-date { margin-top: 40px; font-size: 14px; color: var(--muted); }
-.foot-langs { display: flex; flex-wrap: wrap; gap: 6px 20px; grid-column: 1 / -1; padding-top: 6px; }
-.foot-langs a[aria-current] { color: var(--white); text-decoration: none; }
-
-/* ---------- booking bar (phones) ---------- */
-.bookbar {
-  position: fixed;
-  inset: auto 0 0 0;
-  z-index: 15;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 10px 18px calc(10px + env(safe-area-inset-bottom));
-  background: rgba(247, 245, 240, .97);
-  box-shadow: 0 -1px 0 var(--line);
-  font-size: 13.5px;
-  line-height: 1.4;
-  color: var(--muted);
-  transform: translateY(110%);
-  transition: transform .3s ease;
-}
-.bookbar.show { transform: none; }
-.bookbar b { display: block; color: var(--ink); font-size: 15px; }
-.bookbar .btn { flex: none; min-height: 46px; padding: 0 22px; font-size: 15px; }
-.bookbar p { min-width: 0; }
-@media (max-width: 430px) {
-  /* Latin copy runs longer: keep the bar to two lines on a phone */
-  :root:lang(en) .bookbar span, :root:lang(fr) .bookbar span { display: none; }
-  :root:lang(en) .bookbar b, :root:lang(fr) .bookbar b { font-size: 14px; text-wrap: balance; }
-}
-@media (max-width: 360px) {
-  :root:lang(en) .bookbar b, :root:lang(fr) .bookbar b { font-size: 13.5px; }
-  :root:lang(en) .bookbar .btn, :root:lang(fr) .bookbar .btn { padding: 0 15px; }
-}
-
-/* ---------- photo viewer ---------- */
-.viewer { width: 100vw; max-width: 100vw; height: 100dvh; max-height: 100dvh; margin: 0; padding: 0; border: 0; background: rgba(12, 16, 13, .96); color: var(--white); }
-.viewer::backdrop { background: rgba(12, 16, 13, .96); }
-.viewer-in { height: 100%; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
-.viewer-bar { display: flex; align-items: center; justify-content: space-between; padding: 14px 18px; font-size: 15px; }
-.viewer-stage { min-height: 0; display: grid; place-items: center; padding: 0 12px; }
-.viewer-stage img { max-width: 100%; max-height: calc(100dvh - 176px); width: auto; height: auto; object-fit: contain; border-radius: 2px; }
-.viewer-nav { display: flex; justify-content: center; gap: 12px; padding: 16px 18px calc(18px + env(safe-area-inset-bottom)); }
-.icon-btn { width: 48px; height: 48px; border-radius: 50%; border: 0; background: rgba(255, 255, 255, .12); cursor: pointer; display: grid; place-items: center; }
-.icon-btn:hover { background: rgba(255, 255, 255, .22); }
-.icon-btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
-
-@media (min-width: 860px) {
-  body { font-size: 17.5px; }
-  .bookbar { display: none; }
-  .closing { padding-bottom: 44px; }
-  .head-in { height: 76px; }
-  .lang-hint { top: 94px; right: 32px; }
-  .wordmark { font-size: 25px; }
-  .site-head.open .nav { inset: 76px 0 auto 0; padding-inline: max(22px, calc((100% - 1120px) / 2)); }
-  .head-right { gap: 14px; }
-  .head-right .btn { display: inline-flex; }
-  .head-right .insta { display: grid; }
-  html { scroll-padding-top: 92px; }
-  .hero { min-height: min(94svh, 880px); }
-  .slide img { object-position: 50% 58%; }
-  .hero-copy { padding-bottom: 84px; }
-  .hero-sub { font-size: 19px; }
-  .ln { display: inline; }
-  .dots { bottom: 30px; }
-  .glance dl { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .glance div { padding: 30px 28px; border-top: 0 !important; }
-  .glance div + div { border-left: 1px solid var(--line); }
-  .glance div:first-child { padding-left: 0; }
-  .glance dd { font-size: 20px; }
-  .band { padding: 120px 0; }
-  .duo { grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; }
-  .duo.flip .media { order: 2; }
-  /* galleries stay gallery-sized on wide screens */
-  .grid { grid-template-columns: repeat(6, 1fr); gap: 8px; max-width: 960px; margin-top: 28px; }
-  .grid.feature { grid-template-columns: repeat(4, 1fr); max-width: 960px; }
-  .rooms { grid-template-columns: 1fr 1fr; gap: 56px; margin-top: 56px; }
-  .room .grid { grid-template-columns: repeat(4, 1fr); max-width: none; margin-top: 8px; }
-  .room .btn { margin-top: auto; }
-  .room .specs { margin-bottom: 30px; }
-  .lobby { grid-template-columns: 1fr 1fr; gap: 72px; align-items: start; margin-top: 104px; padding-top: 88px; }
-  .lobby .grid { grid-template-columns: repeat(3, 1fr); margin-top: 0; max-width: none; }
-  .reel-nav { display: flex; }
-  .reel { margin-inline: 0; padding-inline: 0; gap: 16px; scroll-padding-inline: 0; }
-  .card { flex-basis: calc((100% - 48px) / 4); }
-  .rv-top { grid-template-columns: 1fr auto; align-items: end; }
-  .rv-list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 88px; }
-  .two-col { grid-template-columns: 1fr 1fr; gap: 88px; }
-  .maps { grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 44px; }
-  .ways { display: grid; grid-template-columns: 1fr 1fr; column-gap: 72px; border-top: 0; }
-  .ways li { border-top: 1px solid var(--line); }
-  .foot { grid-template-columns: 1fr auto; align-items: end; }
-  .viewer-stage { padding: 0 72px; }
-}
-/* ---------- other pages: story, the stay, reviews, getting here, local picks ---------- */
-main.sub { padding-top: 64px; }
-.page-head { padding: 52px 0 6px; }
-.eyebrow { font-size: 14px; font-weight: 600; letter-spacing: .06em; color: var(--wood); }
-:root:lang(en) .eyebrow, :root:lang(fr) .eyebrow { text-transform: uppercase; letter-spacing: .12em; font-size: 12.5px; }
-.page-head h1 { margin-top: 10px; font-size: clamp(33px, 8.8vw, 58px); }
-.page-head .lead { margin-top: 18px; max-width: var(--measure); font-size: 17px; color: var(--muted); }
-.page-head .sign { margin-top: 14px; }
-.sub .band h1 { font-size: clamp(30px, 7.4vw, 46px); }
-.page-head + .band, .page-head + .pk-filter + .band { padding-top: 44px; }
-.jump { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
-.jump a, .pk-chips button, .rv-sort button { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 16px; border: 1px solid var(--line); border-radius: 999px; background: transparent; font-size: 14.5px; font-weight: 600; letter-spacing: 0; text-decoration: none; cursor: pointer; }
-.jump a:hover, .pk-chips button:hover, .rv-sort button:hover { border-color: var(--ink); }
-.pk-chips button[aria-pressed="true"], .rv-sort button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--white); }
-.pk-chips .num { font-weight: 500; opacity: .62; font-size: 13px; }
+.waymap { --text: var(--sans); --display: var(--serif); --wood: #8A4A2C; --muted: var(--ink-soft); border-radius: 0; }
+.gmap { display: block; width: 100%; aspect-ratio: 32 / 25; border: 0; background: var(--paper-deep); }
+.rows { margin-top: clamp(36px, 5vw, 56px); border-top: 1px solid var(--line); }
+.rows li { padding: 20px 0; border-bottom: 1px solid var(--line); color: var(--ink-soft); font-size: .95em; }
+.rows b { display: block; font-weight: 400; color: var(--ink); font-size: 1.03em; letter-spacing: .05em; margin-bottom: 4px; }
+:lang(en) .rows b, :lang(fr) .rows b { letter-spacing: 0; }
 
 /* story */
 .photo-row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
-.photo-row img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 3px; }
-.notes { margin-top: 28px; display: grid; gap: 14px; max-width: 46em; }
-.note-card a { display: grid; gap: 6px; padding: 24px 24px 22px; border: 1px solid var(--line); border-radius: 4px; text-decoration: none; transition: border-color .15s ease; }
-.note-card a:hover { border-color: var(--ink); }
-.note-kind { font-size: 13.5px; font-weight: 600; color: var(--wood); }
-.note-card b { font-family: var(--display); font-weight: var(--display-weight); font-size: 21px; line-height: 1.4; }
-.note-sum { color: var(--muted); font-size: 15.5px; }
-.note-go { margin-top: 6px; font-size: 15px; font-weight: 600; color: var(--wood); }
-.note-go::after { content: " →"; }
+.photo-row img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.notes { margin-top: 26px; display: grid; gap: 14px; max-width: 46em; }
+.note-card a { display: grid; gap: 6px; padding: 24px 26px 22px; border: 1px solid var(--line); background: rgba(255, 255, 255, .45); transition: border-color .2s ease; }
+.note-card a:hover { border-color: var(--line-strong); }
+.note-kind { font-family: var(--sans); font-size: 12px; letter-spacing: .06em; color: var(--ink-faint); }
+.note-card b { font-weight: 400; font-size: 1.08em; line-height: 1.6; letter-spacing: .04em; }
+.note-sum { color: var(--ink-soft); font-size: .92em; }
+.note-go { margin-top: 6px; font-size: 13px; letter-spacing: .08em; color: var(--green); }
+.note-go::after { content: " →"; font-family: var(--sans); }
 
-/* reviews */
-.rv-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 20px; margin-top: 30px; padding-top: 22px; border-top: 1px solid var(--line); }
-.rv-count { font-size: 15px; color: var(--muted); }
-.rv-count b { color: var(--ink); }
+/* reviews page */
+.rv-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-start; gap: 14px 20px; margin-top: 30px; padding-top: 22px; border-top: 1px solid var(--line); }
 .rv-sort { display: flex; flex-wrap: wrap; gap: 8px; }
 .rv-all { max-width: 46em; }
+.rv { padding: 30px 0; border-bottom: 1px solid var(--line); }
 .rv-all .rv:first-child { padding-top: 0; }
 .rv-all .rv[hidden] { display: none; }
+.rv-who { display: flex; align-items: center; gap: 13px; }
+.avatar { width: 42px; height: 42px; flex: none; border-radius: 50%; background: var(--green); color: var(--paper); display: grid; place-items: center; font-family: var(--sans); font-size: 15px; }
+.rv-who b { display: block; font-family: var(--sans); font-weight: 500; font-size: 14.5px; line-height: 1.4; }
+.rv-meta { display: block; font-family: var(--sans); font-size: 12.5px; color: var(--ink-faint); line-height: 1.5; }
+.stars { color: var(--lamp); font-size: 10px; letter-spacing: 1.5px; vertical-align: 1px; margin-right: 6px; }
 /* hundreds of reviews in six languages: set in the reader's own system fonts so the site's font files stay small */
-.rv-all .orig, .rv-all .tr { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", "Hiragino Sans", "PingFang SC", "Microsoft YaHei", sans-serif; font-weight: 400; font-size: 16.5px; line-height: 1.75; letter-spacing: 0; }
-.rv-all .orig { color: var(--ink); }
+.rv-all .orig, .rv-all .tr { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", "Hiragino Sans", "PingFang SC", "Microsoft YaHei", sans-serif; font-weight: 400; font-style: normal; font-size: 15.5px; line-height: 1.8; letter-spacing: 0; }
+.rv-all .orig { margin-top: 16px; color: var(--ink); }
+.rv-all .tr { margin-top: 10px; color: var(--ink-soft); }
 .rv-all :lang(ja) { font-family: -apple-system, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif; line-break: strict; }
 .rv-all :lang(zh-Hant) { font-family: -apple-system, "PingFang TC", "Microsoft JhengHei", sans-serif; }
 .rv-all :lang(zh-Hans), .rv-all :lang(zh) { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
 .rv-all :lang(ko) { word-break: keep-all; }
-.rv .grid.rv-photos { grid-template-columns: repeat(4, 1fr); max-width: 520px; margin-top: 18px; gap: 6px; }
-.rv-more { margin-top: 34px; }
+.grid { display: grid; gap: 6px; }
+.grid button { position: relative; overflow: hidden; background: var(--paper-deep); cursor: zoom-in; aspect-ratio: 1; }
+.grid img { width: 100%; height: 100%; object-fit: cover; }
+.rv .grid.rv-photos { grid-template-columns: repeat(4, 1fr); max-width: 480px; margin-top: 18px; }
+.rv-pager { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px; margin-top: 44px; font-family: var(--sans); font-size: 13px; }
+.rv-pager[hidden] { display: none; }
+.rv-pager button { min-width: 38px; height: 38px; padding: 0 8px; border: 1px solid transparent; color: var(--ink-soft); font-variant-numeric: tabular-nums; transition: border-color .2s ease, color .2s ease; }
+.rv-pager button:hover { border-color: var(--line-strong); color: var(--ink); }
+.rv-pager button[aria-current] { border-color: var(--green); color: var(--green); }
+.rv-pager button:disabled { opacity: .3; cursor: default; border-color: transparent; }
+.rv-pager span { padding: 0 4px; color: var(--ink-faint); }
 .rv-foot { margin-top: 34px; }
 
 /* local picks */
-.pk-filter { position: sticky; top: 64px; z-index: 5; background: rgba(247, 245, 240, .96); border-bottom: 1px solid var(--line); margin-top: 30px; }
-.pk-chips { display: flex; gap: 8px; overflow-x: auto; padding: 12px 0; scrollbar-width: none; }
+.pk-filter { position: sticky; top: 64px; z-index: 5; background: rgba(246, 244, 239, .95); border-bottom: 1px solid var(--line); margin-top: 26px; }
+.pk-chips { display: flex; gap: 8px; overflow-x: auto; padding: 12px var(--gutter); scrollbar-width: none; }
 .pk-chips::-webkit-scrollbar { display: none; }
 .pk-chips button { flex: none; }
 .pk-sec[hidden] { display: none; }
+.pk-sec h2 { font-size: 17px; letter-spacing: .08em; }
+:lang(en) .pk-sec h2, :lang(fr) .pk-sec h2 { font-size: 24px; letter-spacing: 0; }
 .pk-sec + .pk-sec { padding-top: 0; }
-.pk-list { display: grid; gap: 0; margin-top: 18px; border-top: 1px solid var(--line); }
+.pk-list { display: grid; margin-top: 18px; border-top: 1px solid var(--line); }
 .pk-card { padding: 28px 0 30px; border-bottom: 1px solid var(--line); }
-.pk-tag { font-size: 13.5px; color: var(--muted); }
-.pk-no { font-family: var(--wordmark); color: var(--wood); margin-right: 4px; }
-.pk-card h3 { margin-top: 8px; font-size: 24px; }
+.pk-tag { font-family: var(--sans); font-size: 12.5px; color: var(--ink-faint); letter-spacing: .02em; }
+.pk-no { font-family: var(--latin); color: var(--lamp); margin-right: 4px; }
+.pk-card h3 { margin-top: 8px; font-size: 20px; letter-spacing: .04em; }
 .pk-card h3 [lang="ko"] { font-family: "Maru Buri", "Noto Serif KR", serif; }
-.pk-alt { display: block; margin-top: 2px; font-family: var(--text); font-weight: 500; font-size: 15px; letter-spacing: 0; color: var(--muted); }
+.pk-alt { display: block; margin-top: 2px; font-family: var(--sans); font-size: 13px; letter-spacing: 0; color: var(--ink-faint); }
 .pk-alt:empty { display: none; }
-.pk-hours { margin-top: 10px; font-size: 13.5px; color: var(--wood); letter-spacing: .02em; }
-.pk-desc { margin-top: 14px; max-width: 40em; }
+.pk-hours { margin-top: 8px; font-family: var(--sans); font-size: 12.5px; color: var(--green); letter-spacing: .02em; }
+.pk-desc { margin-top: 12px; max-width: 40em; color: var(--ink-soft); font-size: .95em; }
 .pk-desc p + p { margin-top: 10px; }
-.pk-desc em { font-style: normal; font-weight: 600; background: linear-gradient(transparent 62%, rgba(224, 129, 43, .22) 62%); }
-.pk-map { margin-top: 16px; font-size: 15px; }
+.pk-desc em { font-style: normal; color: var(--ink); background: linear-gradient(transparent 64%, rgba(212, 122, 44, .2) 64%); }
+.pk-map { margin-top: 14px; font-family: var(--sans); font-size: 13px; }
+.pk-map a { color: var(--green); border-bottom: 1px solid rgba(31, 58, 43, .35); }
 .pk-map a::after { content: " →"; }
-.pk-close .lead { margin-top: 16px; max-width: var(--measure); color: var(--muted); }
+.pk-close .lead { margin-top: 16px; max-width: var(--measure); color: var(--ink-soft); }
 
-@media (min-width: 860px) {
-  main.sub { padding-top: 76px; }
-  .page-head { padding: 92px 0 10px; }
-  .page-head .lead { font-size: 18.5px; }
-  .page-head + .band, .page-head + .pk-filter + .band { padding-top: 64px; }
+/* privacy */
+.sec.policy h2 { font-size: 17px; margin-top: 40px; letter-spacing: .05em; }
+.sec.policy h2:first-child { margin-top: 0; }
+.sec.policy .copy { max-width: 44em; color: var(--ink-soft); font-size: .95em; }
+.sec.policy .copy > p + p { margin-top: 12px; }
+.policy-date { margin-top: 40px; font-family: var(--sans); font-size: 12.5px; color: var(--ink-faint); }
+
+@media (min-width: 640px) {
+  .hero-frame { aspect-ratio: 16 / 9.2; max-height: 76vh; }
+  .hero { padding-top: 10px; }
+  .hero-arrow.prev { left: 10px; }
+  .hero-arrow.next { right: 10px; }
+  .dots { bottom: 18px; }
+  .card { flex-basis: 44%; }
   .photo-row { grid-template-columns: repeat(4, 1fr); gap: 12px; }
-  .pk-filter { top: 76px; }
-  .pk-list { grid-template-columns: 1fr 1fr; column-gap: 72px; border-top: 0; }
-  .pk-card { border-top: 1px solid var(--line); border-bottom: 0; }
-  .rv-bar { margin-top: 40px; }
 }
-
+@media (min-width: 760px) {
+  .quiet-note { grid-template-columns: 1.5fr 240px; gap: 40px; }
+  .voices { grid-template-columns: repeat(3, 1fr); gap: 40px; }
+}
+@media (min-width: 820px) {
+  .mosaic { grid-template-columns: 1.15fr 1fr .9fr; gap: 28px; }
+  .host-grid { grid-template-columns: .92fr 1.18fr; }
+  .info-grid { grid-template-columns: 1.3fr 1fr; gap: 72px; }
+  .maps { grid-template-columns: 1fr 1fr; gap: 32px; }
+  .rows { display: grid; grid-template-columns: 1fr 1fr; column-gap: 64px; border-top: 0; }
+  .rows li { border-top: 1px solid var(--line); border-bottom: 0; }
+  .pk-list { grid-template-columns: 1fr 1fr; column-gap: 64px; border-top: 0; }
+  .pk-card { border-top: 1px solid var(--line); border-bottom: 0; }
+  .reel-nav { display: flex; }
+  .reel { margin-inline: 0; padding-inline: 0; gap: 16px; scroll-padding-inline: 0; }
+  .card { flex-basis: calc((100% - 48px) / 4); }
+  .head-right { gap: 10px; }
+  .insta { display: grid; }
+  .lang { display: inline-flex; }
+}
+@media (min-width: 860px) {
+  .ed-grid { grid-template-columns: minmax(0, 1.48fr) minmax(0, 1fr); }
+  .ed-grid.flip { grid-template-columns: minmax(0, 1fr) minmax(0, 1.48fr); }
+  .ed-grid.flip .ed-media { order: 2; }
+  .ed-body { padding-top: 18px; }
+}
 /* the full menu fits in the bar from here; below it the menu button opens the sheet */
-@media (min-width: 1140px) {
-  .nav, .site-head.open .nav { position: static; display: flex; flex-direction: row; gap: 26px; padding: 0; background: none; box-shadow: none; overflow: visible; max-height: none; font-size: 15.5px; }
-  .nav a, .site-head.open .nav a { padding: 0; border: 0; font-family: var(--text); font-weight: 400; font-size: 15.5px; text-decoration: none; opacity: .9; white-space: nowrap; }
-  .nav a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 6px; }
-  .nav a[aria-current="page"] { opacity: 1; text-decoration: underline; text-underline-offset: 6px; color: inherit; }
-  .nav .nav-insta, .site-head.open .nav .nav-insta { display: none; }
+@media (min-width: 1100px) {
+  .nav, .site-head.open .nav { position: static; display: flex; flex-direction: row; align-items: center; gap: 26px; padding: 0; background: none; box-shadow: none; overflow: visible; max-height: none; }
+  .nav > a, .site-head.open .nav > a { position: relative; padding: 4px 0; border: 0; font-size: 13px; letter-spacing: .08em; color: var(--ink-soft); white-space: nowrap; transition: color .25s ease; }
+  :lang(en) .nav > a, :lang(fr) .nav > a { letter-spacing: .02em; font-size: 14.5px; }
+  .nav > a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--ink); transform: scaleX(0); transform-origin: left; transition: transform .3s ease; }
+  .nav > a:hover, .nav > a[aria-current="page"] { color: var(--ink); }
+  .nav > a:hover::after, .nav > a[aria-current="page"]::after { transform: scaleX(1); }
+  .nav .nav-insta, .nav-langs { display: none; }
   .menu-btn { display: none; }
-  .site-head.open:not(.solid) { background: transparent; color: var(--white); box-shadow: none; }
+  .site-head.open { border-bottom-color: transparent; }
+  .site-head.open.scrolled { border-bottom-color: var(--line); }
+}
+@media (min-width: 1280px) {
+  .brand-tag { display: inline-block; }
 }
 </style>
 </head>
 <body>
 
 <header class="site-head" id="head">
-  <div class="wrap head-in">
-    <a class="wordmark" href="./" aria-label="Stay Eego">Stay Eego</a>
+  <div class="head-in">
+    <a class="brand" href="./" aria-label="Stay Eego">
+      <svg class="brand-mark" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17.5 L18 7 L31 17.5"/><path d="M9 14.5 V29 H27 V14.5"/><path d="M14.5 29 V22.5 H19.5 V29"/><rect x="21.5" y="19.5" width="3.2" height="3.2"/><path d="M23.5 11 V7.5 H26 V13"/></svg>
+      <span class="brand-name">stay eego</span>
+      <span class="brand-tag" data-i18n="brandTag">水原・行宮洞、夫婦が暮らす二階建ての家</span>
+    </a>
     <nav class="nav" id="siteNav" aria-label="サイトメニュー" data-i18n-aria="navLabel">
       <a href="story.html" data-nav="story" data-i18n="navStory">ストーリー</a>
       <a href="house.html" data-nav="house" data-i18n="navHouse">お部屋と宿</a>
@@ -630,6 +593,7 @@ main.sub { padding-top: 64px; }
       <a href="access.html" data-nav="access" data-i18n="navAccess">アクセス</a>
       <a href="picks.html" data-nav="picks" data-i18n="navPicks">行きつけ</a>
       <a class="nav-insta" href="https://www.instagram.com/stay.eego/" target="_blank" rel="noopener" data-i18n="footInsta">Instagram @stay.eego</a>
+      <div class="nav-langs" id="navLangs"></div>
     </nav>
     <div class="head-right">
       <label class="lang">
@@ -644,7 +608,7 @@ main.sub { padding-top: 64px; }
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
       </label>
       <a class="insta" href="https://www.instagram.com/stay.eego/" target="_blank" rel="noopener" aria-label="Instagram @stay.eego" data-i18n-aria="instaLabel"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.9" fill="currentColor" stroke="none"/></svg></a>
-      <a class="btn small" href="book.html" data-i18n="book">空室を見る</a>
+      <a class="nav-book" href="book.html" data-i18n="book">空室を見る</a>
       <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav" aria-label="メニューを開く" data-i18n-aria="menuOpen"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="m1" d="M4 7h16"/><path class="m2" d="M4 12h16"/><path class="m3" d="M4 17h16"/></svg></button>
     </div>
   </div>
@@ -658,33 +622,38 @@ main.sub { padding-top: 64px; }
       <p class="lead" data-i18n="spLead">祖父の代から40年以上この場所を守ってきた行宮洞の家で、わたしたち夫婦がお客さまをお迎えしながら暮らす日々のお話です。</p>
     </div>
   </header>
-  <section class="band" id="story">
-    <div class="wrap duo">
-      <div class="media">
-        <img src="../img/hosts-kitchen.jpg" width="780" height="800" loading="lazy" alt="朝ごはんの食卓を前に、並んで笑うネネとミンホ" data-i18n-alt="storyAlt">
-      </div>
-      <div>
-        <h2 data-i18n="storyTitle">ネネが生まれ育った家で、<br>夫婦でお客さまをお迎えしています</h2>
-        <div class="copy">
-          <p data-i18n="story1">この家は、ネネの祖父の代から40年以上、家族が暮らしてきた家です。ネネはこの町で生まれ育ち、ミンホは15年前に行宮洞が気に入って移り住み、ゲストハウスを始めました。</p>
-          <p data-i18n="story2">夫婦になってから、この家の1階で何年か小さな食堂を営み、いまは客室をふたつだけ置いてお客さまをお迎えしています。1日に2組だけの小さな宿なので、お越しくださる方とゆっくりお話ししたり、毎朝の食卓を丁寧に整えたりできるんです。</p>
-          <p data-i18n="story3">わたしたちふたりは、すぐ上の2階で暮らしています。お手伝いできることがあるときはいつでも近くにいますし、お部屋でお休みのときはそっと静かにしていますね。</p>
+  <section class="sec reveal" id="story">
+    <div class="wrap">
+      <h2 class="sec-head"><span class="sec-en" lang="en">hosts</span><span class="sec-rule" aria-hidden="true"></span><span class="sec-ko" data-i18n="hoKo">ネネとミンホ</span></h2>
+      <div class="host-grid">
+        <div class="host-photo">
+          <img src="../img/hosts-kitchen.jpg" width="780" height="800" loading="lazy" alt="朝ごはんの食卓を前に、並んで笑うネネとミンホ" data-i18n-alt="storyAlt">
         </div>
-        <p class="sign" data-i18n="storySign">ネネ &amp; ミンホ</p>
+        <div>
+          <h3 class="ed-sub" data-i18n="storyTitle">ネネが生まれ育った家で、夫婦でお客さまをお迎えしています</h3>
+          <div class="ed-copy">
+            <p data-i18n="story1">この家は、ネネの祖父の代から40年以上、家族が暮らしてきた家です。ネネはこの町で生まれ育ち、ミンホは15年前に行宮洞に惚れこんで移り住み、ゲストハウスを始めました。</p>
+            <p data-i18n="story2">夫婦になってから、この家の1階で何年か小さな食堂を営み、いまはお部屋をふたつだけ置いてお客さまをお迎えしています。わたしたちはすぐ上の2階に住んでいます。お手伝いが必要なときはいつでもそばに、お部屋でお休みのときはそっと控えています。</p>
+          </div>
+          <blockquote class="host-quote">
+            <p data-i18n="featQuote">「生まれてから40年暮らしてきたこの町の空気ごと、守っていきたいんです。これからもずっと、ここに根を張って生きていきたいから。」</p>
+            <small><a href="https://www.airbnb.co.kr/e/ppap_travelislivingtogether_host1" target="_blank" rel="noopener" data-i18n="featSrc">Airbnb「旅は、ともに暮らすこと」キャンペーンのインタビューより</a></small>
+          </blockquote>
+        </div>
       </div>
     </div>
   </section>
-  <section class="band alt story-photos" aria-label="家とホストの写真" data-i18n-aria="spPhotosLabel">
+  <section class="sec story-photos" aria-label="家とホストの写真" data-i18n-aria="spPhotosLabel">
     <div class="wrap">
       <div class="photo-row">
-        <figure><img src="../img/house-day.jpg" width="1200" height="1600" loading="lazy" alt="昼の庭。モミジと石畳の向こうに白い二階建ての家" data-i18n-alt="spAltDay"></figure>
+        <figure><img src="../img/house-day.jpg" width="1200" height="1600" loading="lazy" alt="昼の庭、サルスベリと石の小道の向こうに見える白い二階家" data-i18n-alt="spAltDay"></figure>
         <figure><img src="../img/hosts-door.jpg" width="1500" height="1282" loading="lazy" alt="玄関の前に並んで笑うネネとミンホ" data-i18n-alt="spAltDoor"></figure>
         <figure><img src="../img/house-night.jpg" width="1440" height="1080" loading="lazy" alt="雪の夜、明かりのともる家と庭" data-i18n-alt="spAltNight"></figure>
         <figure><img src="../img/hosts-talk.jpg" width="1500" height="1000" loading="lazy" alt="テーブルで話すネネとミンホ" data-i18n-alt="spAltTalk"></figure>
       </div>
     </div>
   </section>
-  <section class="band" id="notes">
+  <section class="sec" id="notes">
     <div class="wrap">
       <h2 data-i18n="spNotesTitle">記録とインタビュー</h2>
       <p class="note" data-i18n="spNotesLead">Stay Eegoを取り上げていただいたインタビューや、わたしたち夫婦が季節ごとに残す町の日記を、ここに少しずつ集めていきます。</p>
@@ -703,42 +672,32 @@ main.sub { padding-top: 64px; }
   </section>
 </main>
 
-<footer class="closing" id="book">
+<footer class="site-foot" id="foot">
   <div class="wrap">
-    <h2 data-i18n="clTitle">空室状況を見る</h2>
-    <p data-i18n="clSay">カレンダーでご希望のお部屋と空いている日付・人数を選ぶと、その日程が反映されたAirbnbの予約画面へすぐ移動します。</p>
-    <div class="choose">
-      <a class="btn" href="book.html?room=alley" data-i18n="raBook">路地の部屋の空室を見る</a>
-      <a class="btn line" href="book.html?room=garden" data-i18n="rgBook">庭の部屋の空室を見る</a>
-    </div>
-    <div class="foot">
-      <div>
-        <span class="wordmark">Stay Eego</span>
-        <p data-i18n="footAddr">Stay Eego・京畿道水原市行宮洞</p>
-        <p data-i18n="footLegal">外国人観光都市民泊業として登録（외국인관광도시민박업 제2024-0001호）</p>
-      </div>
-      <p class="foot-links">
-        <a href="https://www.instagram.com/stay.eego/" target="_blank" rel="noopener" data-i18n="footInsta">Instagram @stay.eego</a>
-        <a href="picks.html" data-i18n="footGuide">ネネがすすめる、行宮洞の行きつけのお店</a>
-        <a class="foot-small" href="privacy.html" data-i18n="footPrivacy">プライバシーポリシー</a>
-      </p>
-      <!-- Plain links to each language's address, for visitors without the menu and for crawlers. The build points them one level up on the language pages. -->
-      <nav class="foot-langs" aria-label="Languages">
-        <a href="../story.html" hreflang="ko" lang="ko" data-langlink="ko">한국어</a>
-        <a href="../en/story.html" hreflang="en" lang="en" data-langlink="en">English</a>
-        <a href="story.html" hreflang="ja" lang="ja" data-langlink="ja" aria-current="page">日本語</a>
-        <a href="../zh/story.html" hreflang="zh-Hans" lang="zh-Hans" data-langlink="zh">简体中文</a>
-        <a href="../zh-tw/story.html" hreflang="zh-Hant" lang="zh-Hant" data-langlink="zh-tw">繁體中文</a>
-        <a href="../fr/story.html" hreflang="fr" lang="fr" data-langlink="fr">Français</a>
-      </nav>
-    </div>
+    <svg class="foot-mark" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17.5 L18 7 L31 17.5"/><path d="M9 14.5 V29 H27 V14.5"/><path d="M14.5 29 V22.5 H19.5 V29"/><rect x="21.5" y="19.5" width="3.2" height="3.2"/><path d="M23.5 11 V7.5 H26 V13"/></svg>
+    <p class="foot-name" lang="en">stay eego</p>
+    <p class="foot-addr" data-i18n="footAddr">水原市八達区新豊洞123-16 ・ @stay.eego</p>
+    <p class="foot-legal" data-i18n="footLegal">外国人観光都市民泊業として登録（외국인관광도시민박업 제2024-0001호）</p>
+    <nav class="foot-links" aria-label="サイトのリンク" data-i18n-aria="footNavLabel">
+      <a href="story.html" data-i18n="navStory">ストーリー</a>
+      <a href="house.html" data-i18n="navHouse">お部屋と宿</a>
+      <a href="reviews.html" data-i18n="navReviews">レビュー</a>
+      <a href="access.html" data-i18n="navAccess">アクセス</a>
+      <a href="picks.html" data-i18n="navPicks">行きつけ</a>
+      <a href="https://www.instagram.com/stay.eego/" target="_blank" rel="noopener">Instagram</a>
+      <a href="privacy.html" data-i18n="footPrivacy">プライバシーポリシー</a>
+    </nav>
+    <!-- Plain links to each language's address, for visitors without the menu and for crawlers. The build points them one level up on the language pages. -->
+    <nav class="foot-langs" aria-label="Languages">
+      <a href="../story.html" hreflang="ko" lang="ko" data-langlink="ko">한국어</a>
+      <a href="../en/story.html" hreflang="en" lang="en" data-langlink="en">English</a>
+      <a href="story.html" hreflang="ja" lang="ja" data-langlink="ja" aria-current="page">日本語</a>
+      <a href="../zh/story.html" hreflang="zh-Hans" lang="zh-Hans" data-langlink="zh">简体中文</a>
+      <a href="../zh-tw/story.html" hreflang="zh-Hant" lang="zh-Hant" data-langlink="zh-tw">繁體中文</a>
+      <a href="../fr/story.html" hreflang="fr" lang="fr" data-langlink="fr">Français</a>
+    </nav>
   </div>
 </footer>
-
-<div class="bookbar">
-  <p><b data-i18n="barTop">朝食付き・最大2名</b><span data-i18n="barSub">ご予約はAirbnbで</span></p>
-  <a class="btn" href="book.html" data-i18n="book">空室を見る</a>
-</div>
 
 <dialog class="viewer" id="viewer" aria-label="写真ビューア" data-i18n-aria="viewerLabel">
   <div class="viewer-in">
@@ -758,33 +717,32 @@ main.sub { padding-top: 64px; }
 <script>
 /*
   Languages
-  Korean is written in the HTML above and is the source copy. To add Japanese
-  or English, fill COPY.ja / COPY.en with the same keys as the data-i18n,
-  data-i18n-alt and data-i18n-aria attributes, plus pageTitle and the UI
-  strings below. A language with no entries keeps its button hidden. Each
-  language loads its own typefaces (see the :lang() rules in the stylesheet).
-  Guest quotes stay in the language they were written in (class "orig");
+  Korean is written in the HTML above and is the source copy. Each other language has its own address,
+  built by scripts/stay_build_pages.py with the copy from i18n/<lang>.json already in the HTML.
+  The keys are the data-i18n, data-i18n-alt, data-i18n-aria and data-i18n-title attributes, plus
+  pageTitle and the strings below. Guest quotes stay in the language they were written in (class "orig");
   only the line under them (class "tr") is translated.
 */
 const COPY = {
   ko: {
     // strings used by the script
-    photosCount: '사진 {n}장',
     photoOf: '{label} {i} / {n}',
     slideLabel: '사진 {i}',
     set_garden: '정원 객실', set_alley: '골목길 객실', set_lobby: '1층 로비',
     set_breakfast: '아침 식사', 'set_breakfast-guest': '게스트가 찍은 아침', set_cats: '게스트가 찍은 고양이',
+    set_scene: '집과 동네', set_companions: '마당의 고양이들',
     set_photo: '사진', set_review: '게스트 사진',
     menuOpen: '메뉴 열기', menuClose: '메뉴 닫기',
-    rvShowMore: '후기 {n}개 더 보기'
+    rvPrev: '이전 쪽', rvNext: '다음 쪽', rvPageOf: '{n}쪽', rvPagesLabel: '후기 쪽 이동'
   },
-  en: {}, ja: {"navStory": "ストーリー", "navReviews": "レビュー", "navAccess": "アクセス", "book": "空室を見る", "hs1t": "行宮洞の静かな路地裏、<br>夫婦が暮らす家でひと晩", "hs1s": "昔からの友人の家に遊びに来たように、気兼ねなくゆっくり休んでいってください。", "hs2t": "ソウルから1時間、<br>城壁に囲まれた古い町、行宮洞へ", "hs2s": "門を出れば、水原華城の城壁道も、何十年と続く老舗や路地のカフェも、すべて歩いて回れます。", "hs3t": "大きな窓から庭と路地を望む、<br>ふたつの静かなお部屋", "hs3s": "1日2組だけが泊まる静かな1階に、それぞれ専用のシャワーとトイレを備えています。", "hs4t": "毎朝、台所でつくる<br>あたたかい家庭の朝ごはん", "hs4s": "焼きたてのふんわり卵焼きに旬のナムル、あたたかい汁もの。朝食はすべてのご宿泊に含まれています。", "hs5t": "庭には近所の猫たちが<br>わが家のように出入りします", "hs5s": "どこへも出かけず、窓辺に座って猫を眺めながら一日を過ごしてもいいんですよ。", "heroProof": "Airbnb評価<bdi data-stat=\"rating\">4.99<\/bdi>・レビュー<bdi data-stat=\"approx\">380<\/bdi>件以上", "g1t": "場所", "g1d": "水原・行宮洞（ヘングンドン）", "g2t": "ソウルから", "g2d": "約1時間", "g3t": "客室", "g3d": "2室・専用シャワーとトイレ", "g4t": "朝食", "g4d": "宿泊料金込み", "storyTitle": "ネネが生まれ育った家で、<br>夫婦でお客さまをお迎えしています", "story1": "この家は、ネネの祖父の代から40年以上、家族が暮らしてきた家です。ネネはこの町で生まれ育ち、ミンホは15年前に行宮洞が気に入って移り住み、ゲストハウスを始めました。", "story2": "夫婦になってから、この家の1階で何年か小さな食堂を営み、いまは客室をふたつだけ置いてお客さまをお迎えしています。1日に2組だけの小さな宿なので、お越しくださる方とゆっくりお話ししたり、毎朝の食卓を丁寧に整えたりできるんです。", "story3": "わたしたちふたりは、すぐ上の2階で暮らしています。お手伝いできることがあるときはいつでも近くにいますし、お部屋でお休みのときはそっと静かにしていますね。", "storySign": "ネネ &amp; ミンホ", "featQuote": "「生まれてから40年暮らしてきたこの町の空気ごと、守っていきたいんです。これからもずっと、ここに根を張って生きていきたいから。」", "featBy": "Airbnbのキャンペーン「旅は、ともに暮らすこと」で、わたしたち夫婦とこの家の物語が紹介されました。", "featLink": "キャンペーンのインタビュー全文を読む", "roomsTitle": "お部屋のご案内", "roomsLead": "1階には「路地の部屋」と「庭の部屋」、ふたつのお部屋が並んでいます。どちらも開放感のある大きな窓と専用のシャワー・トイレがあり、ベッドや家具は部屋の間取りに合わせて無垢材であつらえました。", "raName": "路地の部屋", "ra1": "行宮洞の路地に向かって広い窓がひらけたお部屋です。窓越しにお隣のチャンドクテ（かめ置き場）や低い瓦屋根が見下ろせて、ベッドに横になりながら、静かな町の昼と夜を眺めるのにぴったりです。", "ra2": "深い緑の壁に、あたたかみのあるチェリー材の家具とオレンジ色のあかりを合わせた、心がほっと落ち着く空間です。室内に専用のトイレとシャワーブースが備わっています。", "sp1": "クイーンサイズベッド1台、最大2名", "sp2": "専用トイレ・シャワーブース", "sp3": "エアコン、床暖房", "sp4": "タオル、ドライヤー、シャンプー・ボディソープ", "sp5": "客室ごとにドアロック", "sp6": "朝食付き", "raBook": "路地の部屋の空室を見る", "rgName": "庭の部屋", "rg1": "家の前庭に向かって大きな窓がひらけたお部屋です。ベッドに寝転ぶと窓いっぱいに庭の木々と空が広がり、日中は陽ざしが奥まで差し込んでとても穏やかです。", "rg2": "深い緑の壁とチェリー材の家具、やさしいオレンジ色のあかりで、目も心もゆっくり休まるように整えました。室内に専用のトイレとシャワーブースがあります。", "rgBook": "庭の部屋の空室を見る", "lbTitle": "1階ロビー", "lb1": "お部屋を出ると、ふたつの客室のお客さまが一緒に使う1階のロビーがあります。真ん中の長い木のテーブルで毎朝の食事を召し上がっていただくほか、昼や夜にはお茶を飲んだり本を読んだりしてくつろげます。", "lb2": "奥のキッチンは朝ごはんの支度をする場所なので、ゲストの方には開放していません。その代わり、果物を召し上がるときや、グラス・お皿・カトラリーが必要なときは、いつでも気軽にお声がけください。すぐにお席までご用意しますね。", "bfTitle": "朝ごはん", "bf1": "毎朝、台所で炊きたてのごはんと汁もの、ふんわり焼いた卵焼き、旬のナムルを並べて、丁寧な韓国の朝ごはんをご用意しています。朝食はすべてのご宿泊に含まれています。", "bf2": "辛いものが苦手な方や、控えたい食材がある方は、チェックイン前にお知らせください。安心してお召し上がりいただけるよう合わせてご用意します。", "bfGuestTitle": "泊まってくださった方が残した朝の時間", "bfGuestSay": "これまでにお泊まりいただいた方が、レビューに載せてくださった朝ごはんの写真と言葉です。", "bfc1": "お料理もすごく丁寧で美味しかったです。特に卵焼きは、もはや芸術の域でした！！", "bfc2": "朝食が特に美味しくて、新鮮でヘルシーなおかずと、ふわふわの卵焼きが印象に残っています。", "bfc3": "", "bfc4": "", "bfc5": "誰かが心を込めて作ってくれた朝ごはんは本当に久しぶりで、とても美味しく、お腹もしっかり満たされました！", "bfc6": "翌朝は、とても韓国らしい朝ごはんを用意してくれました。見た目もきれいで、味も美味しかったです。", "bfc7": "ほかのゲストさんが「グルメリストの中でいちばん美味しいのは朝ごはん」と言っていた理由が、わかった気がします。", "bfc8": "朝ごはんも丁寧で美味しい韓国料理なので、お腹にやさしく一日をスタートできます。", "gdTitle": "庭には、猫たちが遊びにきます", "gd1": "庭には近所の猫たちが気ままに遊びに来て昼寝をして帰り、家の中ではわたしたちの猫・シルが暮らしています。部屋の窓辺に座って庭の猫たちを眺めているうちに、一日が過ぎてしまう方も少なくありません。", "gd2": "下の写真と言葉は、すべてお泊まりいただいた方がレビューに残してくださった記録です。", "catc1": "大きな窓から庭の景色が見えるので、猫たちもよく見えます（笑）", "catc2": "朝起きて窓から猫たちを眺められて、本当に本当に幸せで、癒やされました！", "catc3": "お庭のかわいい猫たちまで…（涙）猫好きとしては、滞在中ずっと幸せでした。", "catc4": "かわいい猫たちに癒やされます。", "catc5": "お庭には猫がたくさんいて、家の中にもシルがいて、すごくよかったです！", "catc6": "「猫天国」というレビューを見て行ったのですが、お庭の猫ちゃんたちもホストさんの猫も、みんな本当にかわいくて…", "catc7": "知らずに行ったのですが、猫ちゃんがたくさんいてうれしかったです…。朝ごはんを食べながら猫たちを眺める時間が、とても幸せでした。", "catc8": "お庭がとても好きでした。猫がたくさんいて…家の中でもぽっちゃりした猫を飼っていて、人懐っこくてすごくかわいいです！", "gdNote": "猫アレルギーのある方は、ご予約前にあらかじめご確認のうえ、必ずお知らせください。", "saidCatTr": "", "townTitle": "行宮洞は、ゆっくり歩いて<br>めぐるのにぴったりの町です", "town1": "門を出て少し歩けば水原華城の城壁道が続き、何十年と続く老舗の食堂や個性豊かな路地のカフェも、すべて散歩がてら歩いて行ける距離にあります。", "town2": "チェックインの際には、普段どんなお料理や雰囲気がお好きか、まずお尋ねしています。その日のお天気やお好みに合わせて、おすすめの散歩コースやお店を選んでお伝えしています。わたしたち夫婦が日頃から通っている町のお気に入り29軒も、地図と一緒にまとめました。", "townLink": "ネネがすすめる行宮洞の行きつけを見る", "saidTownTr": "アドバイスをひとつ。韓国旅行にはぜひ水原を組み込んで、しっかり見て回れるよう少なくとも2泊してください。", "rvTitle": "泊まってくださった方の声", "rvScore": "Airbnbでの評価は、庭の部屋が<bdi data-stat=\"garden\">4.99<\/bdi>、路地の部屋が<bdi data-stat=\"alley\">4.98<\/bdi>。これまでに<bdi data-stat=\"reviews\">389<\/bdi>件のレビューが集まっています。", "rvAll": "Airbnbで元のレビューを見る", "rv1": "", "rv2": "泊まりに来たというより、古い友人の家を訪ねたような気分でした。", "rv3": "ここで過ごした最初の夜、ソウルを何日も旅してきて初めてぐっすり眠れました。本当に心地よくて、心も体もほぐれる癒やしの宿です！", "rv4": "", "rv5": "慌ただしいソウルのあとに、ネネさんとミンホさんの家に泊まったのは正解でした。旅の途中の、魔法のようなひと休みでした。", "rv6": "ネネさんとミンホさんの家で、忘れられない2泊を過ごしました。まるで『ヒョリの民宿』の世界に入り込んだみたいでした。", "acTitle": "アクセス", "ac1t": "ソウル駅から", "ac1": "列車で水原（スウォン）駅までお越しになり、タクシーに乗り換えると家の前まで1時間少しです。直線距離では約30kmです。", "ac2t": "仁川空港から", "ac2": "水原行きの空港リムジンバスに乗り、水原駅からタクシーに乗り換えると、家まで2時間ほどです。", "ac3t": "お車の場合", "ac3": "家のすぐ前に駐車していただけます。スペースを空けておきますので、ご出発前にひと声お知らせください。", "fqTitle": "よくあるご質問", "f1q": "ホスト夫婦と同じ家で過ごすことになりますか？", "f1a": "はい、わたしたち夫婦は2階に暮らしていて、ゲストのお部屋はふたつとも1階にあります。各お部屋と専用のシャワー・トイレは泊まられる方だけの独立した空間で、1階中央のロビーは2室のお客さまで共用となります。キッチンは朝食の支度のためわたしたちだけが使いますが、お皿やコップ、カトラリーが必要なときはお声がけいただければすぐにご用意します。", "f2q": "どの言語でやりとりできますか？", "f2a": "少しですが、日本語もお話しできます。韓国語と英語なら、いつでも気軽にお話しいただけます。", "f3q": "チェックインとチェックアウトの時間はいつですか？", "f3a": "チェックインは午後4時から、チェックアウトは午前11時までです。", "f4q": "滞在中に洗濯はできますか？", "f4a": "はい、お洗濯が必要なときは、わたしたちが無料で洗濯から乾燥までお手伝いしています。気軽にお声がけください。", "f5q": "予約と支払いはどのようにしますか？", "f5a": "すべてのご予約とお支払いはAirbnbを通じて行われます。このサイトで空いている日付を選ぶか、予約ボタンを押すと、AirbnbのStay Eegoページへ直接つながります。", "clTitle": "空室状況を見る", "clSay": "カレンダーでご希望のお部屋と空いている日付・人数を選ぶと、その日程が反映されたAirbnbの予約画面へすぐ移動します。", "footAddr": "Stay Eego・京畿道水原市行宮洞", "footLegal": "外国人観光都市民泊業として登録（외국인관광도시민박업 제2024-0001호）", "footInsta": "Instagram @stay.eego", "footGuide": "ネネがすすめる、行宮洞の行きつけのお店", "footPrivacy": "プライバシーポリシー", "barTop": "朝食付き・最大2名", "barSub": "ご予約はAirbnbで", "h1Alt": "もみじの木と石の小道がある庭、その奥の白い家", "h2Alt": "雪をかぶった行宮洞の瓦屋根と松", "h3Alt": "緑の壁とオレンジ色のあかりがある路地の部屋", "h4Alt": "庭の木のテーブルに並んだ朝ごはん", "h5Alt": "庭の階段の上で眠る茶トラの猫", "storyAlt": "朝ごはんの食卓を前に、並んで笑うネネとミンホ", "raAlt": "窓の外にかめ置き場と瓦屋根が見える路地の部屋", "rgAlt": "緑の壁とオレンジ色のあかり、木々が見える広い窓がある庭の部屋", "townAlt": "客室の窓から見える行宮洞の路地、かめ置き場とお店", "navLabel": "サイトメニュー", "instaLabel": "Instagram @stay.eego", "heroLabel": "Stay Eegoの写真", "glanceLabel": "Stay Eegoの概要", "reelPrev": "前へ", "reelNext": "次へ", "stars5": "星5つ", "photosCount": "写真{n}枚", "photoOf": "{label} {i} / {n}", "slideLabel": "写真{i}", "set_garden": "庭の部屋", "set_alley": "路地の部屋", "set_lobby": "1階ロビー", "set_breakfast": "朝ごはん", "set_breakfast-guest": "ゲストが撮った朝ごはん", "set_cats": "ゲストが撮った猫たち", "set_photo": "写真", "pageTitle": "ストーリー｜ネネとミンホが暮らす築40年の家｜ステイ・イゴ", "metaDescription": "水原・行宮洞（ヘングンドン）で40年以上受け継がれてきた家と、そこでお客さまを迎えるネネとミンホの物語。Airbnbキャンペーンのインタビューと夫婦の記録をまとめました。", "ac4t": "江南駅から", "ac4": "江南駅から水原行きの広域バスに乗れば、乗り換えなしで1時間ほどで行宮洞の近くに着きます。直線距離では約24kmです。", "mapIcn": "仁川空港", "mapSeoul": "ソウル駅", "mapGangnam": "江南駅", "mapIcnTime": "約2時間", "mapSeoulTime": "約1時間", "mapGangnamTime": "約1時間", "mapHere": "Stay Eego", "mapHereSub": "水原・行宮洞", "mapSea": "黄海", "mapRiver": "漢江", "mapCitySeoul": "ソウル", "mapCityIncheon": "仁川", "mapAlt": "仁川空港・ソウル駅・江南駅からStay Eegoまでの位置と所要時間を示した地図", "mapNote": "地図上の同心円はStay Eegoを基準にした直線距離です。実際の移動時間は交通状況によって少し前後します。", "gmapTitle": "Stay Eegoの場所を示す地図", "gmapOpen": "Googleマップで開く", "addr": "京畿道 水原市 八達区 新豊洞 123-16（경기도 수원시 팔달구 신풍동 123-16）", "rvNum": "<bdi data-stat=\"rating\">4.99<\/bdi>", "viewerLabel": "写真ビューア", "viewerClose": "閉じる", "viewerPrev": "前の写真", "viewerNext": "次の写真", "navHouse": "お部屋と宿", "navPicks": "行きつけ", "storyMore": "わたしたちの物語をもっと見る", "rvMore": "レビューをすべて読む", "rvShowMore": "レビューをあと{n}件見る", "menuOpen": "メニューを開く", "menuClose": "メニューを閉じる", "set_review": "ゲストの写真", "spEyebrow": "ストーリー", "spTitle": "ネネとミンホ、そしてこの家", "spLead": "祖父の代から40年以上この場所を守ってきた行宮洞の家で、わたしたち夫婦がお客さまをお迎えしながら暮らす日々のお話です。", "spNotesTitle": "記録とインタビュー", "spNotesLead": "Stay Eegoを取り上げていただいたインタビューや、わたしたち夫婦が季節ごとに残す町の日記を、ここに少しずつ集めていきます。", "spAirbnbKind": "Airbnbキャンペーン・インタビュー", "spAirbnbTitle": "「旅は、ともに暮らすこと」ステイ・イゴの物語", "spAirbnbGo": "Airbnbで全文を読む", "spAltDay": "昼の庭。モミジと石畳の向こうに白い二階建ての家", "spAltDoor": "玄関の前に並んで笑うネネとミンホ", "spAltNight": "雪の夜、明かりのともる家と庭", "spAltTalk": "テーブルで話すネネとミンホ", "spPhotosLabel": "家とホストの写真"}, zh: {}, 'zh-tw': {}, fr: {}
+  en: {}, ja: {"navStory": "ストーリー", "navHouse": "お部屋と宿", "navReviews": "レビュー", "navAccess": "アクセス", "navPicks": "行きつけ", "footInsta": "Instagram @stay.eego", "book": "空室を見る", "raName": "路地の部屋", "ra1": "行宮洞の路地に向かって広い窓がひらけたお部屋です。窓越しにお隣のかめ置き場や低い瓦屋根が見下ろせて、横になりながら静かな町の昼と夜を眺めるのにぴったりです。", "ra2": "深い緑の壁に、お部屋に合わせてあつらえた桜材の家具、夜をあたためる橙色の灯り。お部屋の中に専用のトイレとシャワーブースがあります。", "sp1": "クイーンサイズベッド1台、最大2名", "sp2": "専用トイレ・シャワーブース", "sp3": "エアコン、床暖房", "sp4": "タオル、ドライヤー、シャンプー・ボディソープ", "sp5": "客室ごとにドアロック", "sp6": "朝食付き", "raBook": "路地の部屋の空室を見る", "rgName": "庭の部屋", "rg1": "前庭に向かって大きな窓がひらけたお部屋です。ベッドに横になると窓いっぱいに庭の木々と空が広がり、日中は陽ざしがお部屋の奥まで届きます。", "rg2": "緑の壁とあたたかな木の家具、やわらかなスタンドの灯りのもとで、目も心もゆっくりほどけていきます。窓の外の庭を散歩する猫たちを眺める楽しみは、このお部屋だけの小さな贈りものです。", "rgBook": "庭の部屋の空室を見る", "lbTitle": "1階ロビー — ふたつのお部屋で分け合う居間", "lb1": "お部屋を出ると、長い木のテーブルが置かれた1階のロビーです。朝はここで温かい朝ごはんを召し上がっていただき、昼や夜にはお茶を飲んだり本を読んだりして、ゆっくりおくつろぎください。グラスやお皿、カトラリーが必要なときは、いつでもお声がけください。", "bf1": "1日2組だけの宿だから、毎朝ていねいにごはんを炊いてお出しできます。温かいごはんと汁もの、焼きたてのふんわり卵焼き、旬のナムルで、おなかにやさしい韓国の朝ごはんを整えます。", "bf2": "辛いものが苦手な方や、避けたい食材がある方は、チェックイン前にお知らせください。お好みに合わせてご用意します。", "storyTitle": "ネネが生まれ育った家で、夫婦でお客さまをお迎えしています", "story1": "この家は、ネネの祖父の代から40年以上、家族が暮らしてきた家です。ネネはこの町で生まれ育ち、ミンホは15年前に行宮洞に惚れこんで移り住み、ゲストハウスを始めました。", "story2": "夫婦になってから、この家の1階で何年か小さな食堂を営み、いまはお部屋をふたつだけ置いてお客さまをお迎えしています。わたしたちはすぐ上の2階に住んでいます。お手伝いが必要なときはいつでもそばに、お部屋でお休みのときはそっと控えています。", "featQuote": "「生まれてから40年暮らしてきたこの町の空気ごと、守っていきたいんです。これからもずっと、ここに根を張って生きていきたいから。」", "storyMore": "わたしたちの物語をもっと読む", "rv1": "", "rv2": "泊まりに来たというより、古い友人の家を訪ねたような気分でした。", "rv3": "ここで過ごした最初の夜、ソウルを何日も旅してきて初めてぐっすり眠れました。本当に心地よくて、心も体もほぐれる癒やしの宿です！", "rvMore": "レビューをすべて読む", "footAddr": "水原市八達区新豊洞123-16 ・ @stay.eego", "footLegal": "外国人観光都市民泊業として登録（외국인관광도시민박업 제2024-0001호）", "footPrivacy": "プライバシーポリシー", "h1Alt": "サルスベリの木と石の小道がある庭、その奥の白い家", "h2Alt": "雪をかぶった行宮洞の瓦屋根と松", "raAlt": "窓の外にかめ置き場と瓦屋根が見える路地の部屋", "rgAlt": "緑の壁とオレンジ色のあかり、木々が見える広い窓がある庭の部屋", "storyAlt": "朝ごはんの食卓を前に、並んで笑うネネとミンホ", "navLabel": "サイトメニュー", "instaLabel": "Instagram @stay.eego", "menuOpen": "メニューを開く", "heroLabel": "Stay Eegoの写真", "viewerPrev": "前の写真", "viewerNext": "次の写真", "viewerLabel": "写真ビューア", "viewerClose": "閉じる", "photoOf": "{label} {i} / {n}", "slideLabel": "写真{i}", "set_garden": "庭の部屋", "set_alley": "路地の部屋", "set_lobby": "1階ロビー", "set_breakfast": "朝ごはん", "set_breakfast-guest": "ゲストが撮った朝ごはん", "set_cats": "ゲストが撮った猫たち", "set_photo": "写真", "set_review": "ゲストの写真", "menuClose": "メニューを閉じる", "pageTitle": "ストーリー｜ネネとミンホが暮らす築40年の家｜ステイ・イゴ", "metaDescription": "水原・行宮洞（ヘングンドン）で40年以上受け継がれてきた家と、そこでお客さまを迎えるネネとミンホの物語。Airbnbキャンペーンのインタビューと夫婦の記録をまとめました。", "brandTag": "水原・行宮洞、夫婦が暮らす二階建ての家", "homeH1": "Stay Eego、水原・行宮洞で夫婦が暮らす二階建ての家", "hCap1": "雪の夜、白い二階家にともる温かな灯り", "hCap2": "サルスベリと石の小道が続く前庭", "hCap3": "ベッドから眺める、夏の大きな窓", "hCap4": "毎朝台所で整える、韓国の朝ごはん", "hCap5": "門を出ればすぐ、行宮洞の城郭の道", "pro1": "水原華城の城壁のふもと、<br>築四十年の白い二階家。", "pro2": "二階には夫婦が暮らし、<br>一階にはお部屋がふたつ。<br>大きな窓から、庭の木々と<br>路地のかめ置き場が見下ろせます。", "pro3": "朝になると台所から<br>ふんわり卵焼きの香りがして、<br>庭では町の猫たちがお昼寝をしています。<br>古い友だちの家に遊びに来たように、<br>ゆっくり、ただゆっくり過ごしていってください。", "scKo": "風景", "scSub": "窓を開ければ、季節と町が入ってきます", "sc1": "門をくぐり石の小道を歩いてくると、庭のまんなかに立つサルスベリがまずお出迎えします。夏には窓いっぱいに赤い花が咲き、冬の夜には雪の積もった枝のあいだから橙色の灯りがこぼれます。", "sc2": "遠くへ出かけなくても大丈夫。ベッドにもたれて窓の外の低い瓦屋根やかめ置き場を眺め、日が暮れるころには城郭の道に沿ってゆっくりひと回り歩いてみてください。", "scLink": "町の行きつけ29軒と散歩地図", "roKo": "ふたつのお部屋", "bfKo": "朝ごはん", "bfSub": "毎朝台所でこしらえる家庭の味", "bfMeta": "朝食はすべてのご宿泊に含まれています。", "cmKo": "庭の猫たち", "cm1": "家の中には、わたしたちと暮らす猫の「シル（시루）」がいます。人が大好きで、ときどきごあいさつに来てくれます。", "cm2": "庭には町の猫たちが自分の家のように出入りして、陽だまりでお昼寝をしていきます。窓辺に座って眺めているうちに一日が過ぎてしまう、という方もたくさんいます。", "cm3": "泊まってくださったお客さまが残していった小さな絵。<br>猫アレルギーのある方は、ご予約の前に必ずお知らせください。", "hoKo": "ネネとミンホ", "featSrc": "Airbnb「旅は、ともに暮らすこと」キャンペーンのインタビューより", "vcKo": "泊まってくださった方の言葉", "inKo": "ご案内", "inAddrT": "住所", "inAddr": "京畿道水原市八達区新豊洞123-16（ソウルから約1時間）", "inRoomsT": "お部屋", "inRooms": "1階の独立したお部屋2室（路地・庭）／各室に専用バスルームと鍵付きドア", "inTimeT": "チェックイン・アウト", "inTime": "チェックイン16:00以降／チェックアウト11:00まで", "inMealT": "朝食", "inMeal": "9:30、韓国の朝ごはん付き", "inAmenT": "設備", "inAmen": "エアコン、床暖房、タオル・ドライヤー・アメニティ、家の前に駐車可、無料の洗濯・乾燥", "inLangT": "言語", "inLang": "韓国語、英語、かんたんな日本語", "bkTitle": "ご希望の日程をご確認ください", "bkSay": "ご予約とお支払いはすべてAirbnbを通して安心して行えます。空いている日を選ぶと、そのお部屋のページへそのままご案内します。", "bkCta": "空室を確認する", "hAltNight": "雪の夜、温かな灯りがともるStay Eegoの二階家", "hAltWindow": "ベッドの向こう、窓いっぱいに庭の木々が見える庭の部屋", "hAltBreakfast": "木のお盆に並んだ卵焼きと韓国の朝ごはん", "cmAlt1": "チェックの毛布の上に座る家猫のシル", "cmAlt2": "庭で休む町の猫", "cmAlt3": "お客さまから贈られた猫の絵", "proLabel": "家からのごあいさつ", "footNavLabel": "サイトのリンク", "set_scene": "家と町", "set_companions": "庭の猫たち", "rvPrev": "前のページ", "rvNext": "次のページ", "rvPageOf": "{n}ページ", "rvPagesLabel": "レビューのページ", "scAlt": "ベッドの向こうの窓いっぱいに、ピンクの花をつけたサルスベリが見える部屋", "lbAlt": "長い木のテーブルとソファ、あたたかな灯りのある1階ロビー", "bfAlt": "木のお盆にのった韓国の朝ごはん。ごはんと汁物、卵焼き、おかず四品", "spEyebrow": "ストーリー", "spTitle": "ネネとミンホ、そしてこの家", "spLead": "祖父の代から40年以上この場所を守ってきた行宮洞の家で、わたしたち夫婦がお客さまをお迎えしながら暮らす日々のお話です。", "spNotesTitle": "記録とインタビュー", "spNotesLead": "Stay Eegoを取り上げていただいたインタビューや、わたしたち夫婦が季節ごとに残す町の日記を、ここに少しずつ集めていきます。", "spAirbnbKind": "Airbnbキャンペーン・インタビュー", "spAirbnbTitle": "「旅は、ともに暮らすこと」ステイ・イゴの物語", "spAirbnbGo": "Airbnbで全文を読む", "spAltDay": "昼の庭、サルスベリと石の小道の向こうに見える白い二階家", "spAltDoor": "玄関の前に並んで笑うネネとミンホ", "spAltNight": "雪の夜、明かりのともる家と庭", "spAltTalk": "テーブルで話すネネとミンホ", "spPhotosLabel": "家とホストの写真"}, zh: {}, 'zh-tw': {}, fr: {}
 };
 const PAGE = 'story';
 // One address per language: scripts/stay_build_pages.py writes en/, ja/, zh/ and fr/ from this file,
 // with the copy from i18n/<lang>.json already in the HTML, and sets PAGE_LANG and COPY there.
 const PAGE_LANG = 'ja';
 const LANGS = ['ko', 'en', 'ja', 'zh', 'zh-tw', 'fr'];
+const LANG_NAMES = { ko: '한국어', en: 'English', ja: '日本語', zh: '简体中文', 'zh-tw': '繁體中文', fr: 'Français' };
 const HTML_LANG = { zh: 'zh-CN', 'zh-tw': 'zh-Hant' };
 const AIRBNB_HOST = { ko: 'www.airbnb.co.kr', en: 'www.airbnb.com', ja: 'www.airbnb.jp', zh: 'zh.airbnb.com', 'zh-tw': 'www.airbnb.com.tw', fr: 'www.airbnb.fr' };
 const langSelect = document.getElementById('langSelect');
@@ -828,22 +786,18 @@ function langUrl(next) {
   return (dir || './') + (PAGE === 'index' ? '' : PAGE + '.html') + (query ? '?' + query : '') + location.hash;
 }
 langSelect.addEventListener('change', () => { location.href = langUrl(langSelect.value); });
+// In the phone menu the languages are plain links.
+const navLangs = document.getElementById('navLangs');
+LANGS.forEach(code => {
+  const a = Object.assign(document.createElement('a'), { href: langUrl(code), textContent: LANG_NAMES[code], lang: HTML_LANG[code] || code });
+  if (code === PAGE_LANG) a.setAttribute('aria-current', 'true');
+  navLangs.append(a);
+});
 
-/* ---------- header, menu and booking bar ---------- */
+/* ---------- header and menu ---------- */
 const head = document.getElementById('head');
-const heroEl = document.getElementById('hero');
-const bookbar = document.querySelector('.bookbar');
-if (heroEl) {
-  new IntersectionObserver(([entry]) => {
-    head.classList.toggle('solid', !entry.isIntersecting);
-    bookbar.classList.toggle('show', !entry.isIntersecting);
-  }, { rootMargin: '-80px 0px 0px 0px' }).observe(heroEl);
-} else {
-  // other pages have no photo under the bar: it starts solid, the booking bar comes up once the reader scrolls
-  head.classList.add('solid');
-  const onScroll = () => bookbar.classList.toggle('show', scrollY > 240);
-  addEventListener('scroll', onScroll, { passive: true }); onScroll();
-}
+const onScroll = () => head.classList.toggle('scrolled', scrollY > 12);
+addEventListener('scroll', onScroll, { passive: true }); onScroll();
 document.querySelectorAll('[data-nav]').forEach(a => { if (a.dataset.nav === PAGE) a.setAttribute('aria-current', 'page'); });
 const menuBtn = document.getElementById('menuBtn');
 function setMenu(open) {
@@ -855,17 +809,17 @@ menuBtn.addEventListener('click', () => setMenu(!head.classList.contains('open')
 document.getElementById('siteNav').addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
 addEventListener('keydown', e => { if (e.key === 'Escape' && head.classList.contains('open')) { setMenu(false); menuBtn.focus(); } });
 
-/* ---------- hero slideshow ---------- */
+/* ---------- hero slideshow: the photo and its caption ---------- */
 const slides = [...document.querySelectorAll('.slide')];
-const heroLines = [...document.querySelectorAll('.hero-line')];
+const caps = [...document.querySelectorAll('.cap')];
 const dots = document.getElementById('dots') || document.createElement('div');
 let current = 0, timer = null;
 function show(i) {
   current = (i + slides.length) % slides.length;
   slides.forEach((s, n) => s.classList.toggle('on', n === current));
-  heroLines.forEach((l, n) => {
-    l.classList.toggle('on', n === current);
-    if (n === current) l.removeAttribute('aria-hidden'); else l.setAttribute('aria-hidden', 'true');
+  caps.forEach((c, n) => {
+    c.classList.toggle('on', n === current);
+    if (n === current) c.removeAttribute('aria-hidden'); else c.setAttribute('aria-hidden', 'true');
   });
   [...dots.children].forEach((d, n) => d.setAttribute('aria-current', String(n === current)));
 }
@@ -873,7 +827,7 @@ function stop() { clearInterval(timer); }
 function play() {
   stop();
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  timer = setInterval(() => show(current + 1), 7000);
+  timer = setInterval(() => show(current + 1), 6200);
 }
 slides.forEach((s, n) => {
   const b = document.createElement('button');
@@ -881,15 +835,14 @@ slides.forEach((s, n) => {
   b.addEventListener('click', () => { show(n); play(); });
   dots.append(b);
 });
-if (slides.length) show(0);
-// The first slide is in the HTML; the rest are fetched once the page has loaded.
+if (slides.length) {
+  show(0);
+  document.getElementById('heroPrev').addEventListener('click', () => { show(current - 1); play(); });
+  document.getElementById('heroNext').addEventListener('click', () => { show(current + 1); play(); });
+}
+// The first photo is in the HTML; the rest are fetched once the page has loaded.
 function startSlides() {
-  slides.slice(1).forEach(s => {
-    const n = s.dataset.n;
-    const source = Object.assign(document.createElement('source'), { media: '(min-width: 860px)', srcset: `../img/hero/s${n}-wide.jpg` });
-    s.prepend(source);
-    s.querySelector('img').src = `../img/hero/s${n}-tall.jpg`;
-  });
+  slides.forEach(s => { if (s.dataset.src) s.querySelector('img').src = s.dataset.src; });
   if (slides.length) play();
 }
 if (document.readyState === 'complete') startSlides(); else addEventListener('load', startSlides);
@@ -901,35 +854,60 @@ const viewer = document.getElementById('viewer');
 const viewerImg = document.getElementById('viewerImg');
 const viewerCount = document.getElementById('viewerCount');
 let openSet = null, openAt = 0;
+const thumbImg = item => Object.assign(document.createElement('img'), { src: '../img/' + item.t, loading: 'lazy', width: item.w, height: item.h, alt: '' });
+
+// Editorial gallery: one large photo, a row of small ones under it. A small one brings its photo up;
+// the large one opens the viewer at that photo, where the rest of the set follows. No counts are shown.
+function buildEd(el) {
+  const name = el.dataset.ed, items = SETS[name] || [];
+  const stage = el.querySelector('.ed-stage'), stageImg = stage.querySelector('img');
+  const shown = items.slice(0, +el.dataset.show || 5);
+  const row = Object.assign(document.createElement('div'), { className: 'ed-thumbs' });
+  row.style.setProperty('--n', shown.length);
+  shown.forEach((item, k) => {
+    const b = Object.assign(document.createElement('button'), { type: 'button', className: 'ed-thumb' });
+    b.dataset.at = k;
+    b.setAttribute('aria-pressed', String(k === 0));
+    b.append(thumbImg(item));
+    b.addEventListener('click', () => {
+      row.querySelectorAll('.ed-thumb').forEach(o => o.setAttribute('aria-pressed', String(o === b)));
+      stage.dataset.at = k;
+      stageImg.style.opacity = '0';
+      setTimeout(() => {
+        stageImg.removeAttribute('data-i18n-alt');
+        stageImg.width = item.w; stageImg.height = item.h;
+        stageImg.src = '../img/' + item.f;
+        stageImg.alt = t('photoOf', { label: setLabel(name), i: k + 1, n: items.length });
+        stageImg.style.opacity = '1';
+      }, 180);
+    });
+    row.append(b);
+  });
+  el.append(row);
+}
 
 function renderGrid(el) {
   const name = el.dataset.grid, items = SETS[name] || [];
   const from = +el.dataset.from || 0, showN = +el.dataset.show || items.length;
   const shown = items.slice(from, from + showN);
-  const rest = items.length - from - shown.length;
   shown.forEach((item, k) => {
     const b = document.createElement('button');
     b.type = 'button';
     b.dataset.open = name;
     b.dataset.at = from + k;
-    const img = Object.assign(document.createElement('img'), { src: '../img/' + item.t, loading: 'lazy', width: item.w, height: item.h, alt: '' });
-    b.append(img);
-    if (k === shown.length - 1 && rest > 0) {
-      const more = document.createElement('span');
-      more.className = 'rest';
-      more.textContent = '+' + rest;
-      b.append(more);
-    }
+    b.append(thumbImg(item));
     el.append(b);
   });
 }
 const setLabel = name => t('set_' + (name.startsWith('rv-') ? 'review' : name));
 function labelGalleries() {
-  document.querySelectorAll('[data-count]').forEach(el => { el.textContent = t('photosCount', { n: (SETS[el.dataset.count] || []).length }); });
-  document.querySelectorAll('.grid button, .shot').forEach(b => {
-    const n = (SETS[b.dataset.open] || []).length;
-    b.querySelector('img').alt = t('photoOf', { label: setLabel(b.dataset.open), i: +b.dataset.at + 1, n });
+  document.querySelectorAll('.grid button, .shot, .ed-thumb, .ed-stage').forEach(b => {
+    const name = b.dataset.open || b.closest('[data-ed]')?.dataset.ed;
+    const img = b.querySelector('img');
+    if (!name || !img || img.hasAttribute('data-i18n-alt')) return;
+    img.alt = t('photoOf', { label: setLabel(name), i: +(b.dataset.at || 0) + 1, n: (SETS[name] || []).length });
   });
+  document.querySelectorAll('.ed-thumb').forEach(b => { b.querySelector('img').alt = ''; b.setAttribute('aria-label', t('photoOf', { label: setLabel(b.closest('[data-ed]').dataset.ed), i: +b.dataset.at + 1, n: (SETS[b.closest('[data-ed]').dataset.ed] || []).length })); });
   [...dots.children].forEach((d, n) => d.setAttribute('aria-label', t('slideLabel', { i: n + 1 })));
 }
 function paint() {
@@ -941,6 +919,7 @@ function paint() {
   new Image().src = '../img/' + next.f;        // warm the next photo
 }
 function step(d) { const n = SETS[openSet].length; openAt = (openAt + d + n) % n; paint(); }
+document.querySelectorAll('[data-ed]').forEach(buildEd);
 document.querySelectorAll('[data-grid]').forEach(renderGrid);
 labelGalleries();
 
@@ -969,7 +948,7 @@ viewer.addEventListener('touchend', e => {
   touchX = null;
 }, { passive: true });
 
-/* ---------- photo reels and dates ---------- */
+/* ---------- photo reels, map and dates ---------- */
 document.querySelectorAll('.reel-nav').forEach(nav => {
   const reel = document.getElementById(nav.dataset.reel);
   nav.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
@@ -992,28 +971,46 @@ function fillDates() {
 }
 fillDates();
 
-/* ---------- review page: order, photos only, and a few at a time ---------- */
+/* ---------- review page: order, photos only, ten to a page ---------- */
 const rvAll = document.getElementById('rvAll');
 if (rvAll) {
   const items = [...rvAll.querySelectorAll('.rv')];
-  const STEP = 30;
-  let showing = STEP, mode = 'long';
-  const more = Object.assign(document.createElement('button'), { type: 'button', className: 'btn line rv-more' });
-  rvAll.after(more);
+  const PER = 10;
+  let page = 0, mode = 'long';
+  const pager = Object.assign(document.createElement('nav'), { className: 'rv-pager' });
+  rvAll.after(pager);
   const order = { long: (a, b) => b.dataset.len - a.dataset.len, new: (a, b) => b.dataset.date.localeCompare(a.dataset.date) || b.dataset.len - a.dataset.len,
                   photo: (a, b) => b.dataset.len - a.dataset.len };
-  function drawReviews() {
+  function drawReviews(scroll) {
     const list = items.filter(el => mode !== 'photo' || +el.dataset.photos > 0).sort(order[mode]);
+    const pages = Math.max(1, Math.ceil(list.length / PER));
+    page = Math.min(Math.max(page, 0), pages - 1);
     items.forEach(el => { el.hidden = true; });
-    list.forEach((el, n) => { rvAll.append(el); el.hidden = n >= showing; });
-    more.hidden = list.length <= showing;
-    more.textContent = t('rvShowMore', { n: Math.min(STEP, list.length - showing) });
+    list.forEach((el, n) => { rvAll.append(el); el.hidden = Math.floor(n / PER) !== page; });
+    pager.setAttribute('aria-label', t('rvPagesLabel'));
+    pager.replaceChildren();
+    const add = (label, to, opts = {}) => {
+      const b = Object.assign(document.createElement('button'), { type: 'button', textContent: label, disabled: !!opts.off });
+      if (opts.aria) b.setAttribute('aria-label', opts.aria);
+      if (opts.now) b.setAttribute('aria-current', 'page');
+      b.addEventListener('click', () => { page = to; drawReviews(true); });
+      pager.append(b);
+    };
+    add('←', page - 1, { off: page === 0, aria: t('rvPrev') });
+    let last = -1;
+    [...new Set([0, page - 1, page, page + 1, pages - 1])].filter(n => n >= 0 && n < pages).sort((a, b) => a - b).forEach(n => {
+      if (n - last > 1) pager.append(Object.assign(document.createElement('span'), { textContent: '…' }));
+      add(String(n + 1), n, { now: n === page, aria: t('rvPageOf', { n: n + 1 }) });
+      last = n;
+    });
+    add('→', page + 1, { off: page >= pages - 1, aria: t('rvNext') });
+    pager.hidden = pages <= 1;
+    if (scroll) rvAll.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
   document.querySelectorAll('[data-sort]').forEach(btn => btn.addEventListener('click', () => {
     document.querySelectorAll('[data-sort]').forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
-    mode = btn.dataset.sort; showing = STEP; drawReviews();
+    mode = btn.dataset.sort; page = 0; drawReviews();
   }));
-  more.addEventListener('click', () => { showing += STEP; drawReviews(); });
   drawReviews();
 }
 
@@ -1025,6 +1022,19 @@ chips.forEach(chip => chip.addEventListener('click', () => {
   const first = document.querySelector('.pk-sec:not([hidden])');
   if (first && first.getBoundingClientRect().top < 0) first.scrollIntoView({ behavior: 'smooth' });
 }));
+
+/* ---------- gentle reveal: only sections that start below the fold fade in ---------- */
+(() => {
+  const els = [...document.querySelectorAll('.reveal')];
+  if (!('IntersectionObserver' in window) || !els.length) return;
+  const vh = innerHeight || 900;
+  els.forEach(el => { if (el.getBoundingClientRect().top < vh * .98) el.classList.add('in'); });
+  document.documentElement.classList.add('js-reveal');
+  const io = new IntersectionObserver(entries => entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), { threshold: .02, rootMargin: '0px 0px 40px 0px' });
+  els.forEach(el => { if (!el.classList.contains('in')) io.observe(el); });
+})();
 
 // Older links carried ?lang=ja; send them to that language's address.
 const asked = new URLSearchParams(location.search).get('lang');
